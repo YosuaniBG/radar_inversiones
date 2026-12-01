@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T03:20:51+00:00",
+  "actualizado": "2026-12-01T03:25:17+00:00",
   "empresas": [
     {
       "ticker": "NVDA",
@@ -23,6 +23,19 @@
       "moneda": "USD",
       "historial": [
         106.45
+      ]
+    },
+    {
+      "ticker": "MU",
+      "nombre": "Micron Technology, Inc. (MU)",
+      "sentimiento": "neutral",
+      "actualizado": "2026-12-01T03:25:17+00:00",
+      "resumen": "Finnhub no devolvió precio, perfil, métricas ni noticias, así que los datos provienen de fuentes web. El 30 de noviembre de 2026 la acción subía cerca de 7% a 692,83 USD, tras dos sesiones al alza y un rebote de 16,54% en cinco días, pero sigue alrededor de 46% por debajo de su máximo de 52 semanas de 1.255 USD. La semana previa fue dura: el 24 de noviembre cayó 10,97% al cierre (630,07 USD) tras un recorte de precio objetivo de BNP Paribas de más de la mitad, y el 25 de noviembre volvió a caer más de 10%. Los resultados fiscales récord y la próxima publicación de resultados el 17 de diciembre (fecha confirmada por varias fuentes, aunque otra fuente la estima el 23 de diciembre) concentran ahora la atención.",
+      "precio": 692.83,
+      "cambio_pct": null,
+      "moneda": "USD",
+      "historial": [
+        692.83
       ]
     }
   ]

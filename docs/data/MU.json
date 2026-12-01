@@ -1,0 +1,90 @@
+{
+  "ticker": "MU",
+  "nombre": "Micron Technology, Inc. (MU)",
+  "sector": "Semiconductores: memoria DRAM/NAND y almacenamiento para centros de datos e IA",
+  "actualizado": "2026-12-01T03:25:17+00:00",
+  "sentimiento": "neutral",
+  "precio": {
+    "actual": 692.83,
+    "cambio_pct": null,
+    "moneda": "USD",
+    "fuente": "búsqueda web (aprox.)"
+  },
+  "historial": [
+    {
+      "fecha": "2026-12-01",
+      "cierre": 692.83
+    }
+  ],
+  "resumen": "Finnhub no devolvió precio, perfil, métricas ni noticias, así que los datos provienen de fuentes web. El 30 de noviembre de 2026 la acción subía cerca de 7% a 692,83 USD, tras dos sesiones al alza y un rebote de 16,54% en cinco días, pero sigue alrededor de 46% por debajo de su máximo de 52 semanas de 1.255 USD. La semana previa fue dura: el 24 de noviembre cayó 10,97% al cierre (630,07 USD) tras un recorte de precio objetivo de BNP Paribas de más de la mitad, y el 25 de noviembre volvió a caer más de 10%. Los resultados fiscales récord y la próxima publicación de resultados el 17 de diciembre (fecha confirmada por varias fuentes, aunque otra fuente la estima el 23 de diciembre) concentran ahora la atención.",
+  "cambios": "Primer informe",
+  "a_favor": [
+    "Ingresos del año fiscal 2026 de 133.190 millones de USD frente a 37.380 millones del año anterior, con utilidad neta GAAP de 84.970 millones (SEC, comunicado del 4T FY2026).",
+    "Ingresos del 4T FY2026 de 54.230 millones de USD, unos 7,5% por encima de lo estimado, con BPA ajustado de 33,42 USD frente a 31,16 esperado (Investing.com).",
+    "Según la llamada de resultados de septiembre, la compañía firmó 26 acuerdos estratégicos con clientes y su obligación de desempeño pendiente (RPO) ronda los 150.000 millones de USD (MarketBeat).",
+    "Múltiplo bajo: PER de 8,62 sobre BPA de últimos doce meses de 79,98 USD según Yahoo Finance, lo que algunos analistas citan como señal de descuento frente a la tesis de demanda de IA.",
+    "Una nota de KB Securities citada por Investing.com sostiene que el mercado es demasiado pesimista sobre la demanda a largo plazo de memoria para IA, y el rebote del 30 de noviembre se atribuyó en parte a ese argumento."
+  ],
+  "en_contra": [
+    "BNP Paribas bajó a neutral y recortó su precio objetivo más de 50% el 24 de noviembre, alegando riesgos en centros de datos y reducción de volúmenes de memoria.",
+    "La acción se mantiene cerca de 46% por debajo de su máximo de 52 semanas de 1.255 USD, lo que refleja la preocupación del mercado por un posible exceso de oferta en memoria.",
+    "Caídas bruscas recientes: -10,97% el 24 de noviembre y más de -10% el 25 de noviembre, en medio de una venta masiva de acciones de IA.",
+    "Beta de 2,40 a 5 años, es decir, la acción tiende a amplificar los movimientos del mercado en ambas direcciones.",
+    "Las fuentes debaten si el ciclo de precios de la memoria está en su punto máximo; analistas advierten que los precios de DRAM podrían bajar, lo que afectaría márgenes récord."
+  ],
+  "riesgos": [
+    "Reversión de precios de DRAM y HBM: si los precios bajan, los márgenes récord y los contratos de suministro podrían perder valor.",
+    "Resultados del 1T FY2027 (17 de diciembre o 23 de diciembre según la fuente): el consenso de BPA es de 37,95 USD y la reacción posterior a resultados anteriores fue fuertemente negativa.",
+    "Huelga sindical en Taiwán: la unión votó 99% a favor de autorizar una huelga, según un titular reportado por finabase.io.",
+    "Desaceleración de la construcción de centros de datos y dudas sobre la rentabilidad de la IA, que han golpeado al sector de semiconductores en noviembre."
+  ],
+  "proximos_eventos": [
+    {
+      "fecha": "2026-12-17",
+      "evento": "Resultados del 1T FY2027 después del cierre (confirmados por Earnings Whispers, Wall Street Horizon y Yahoo Finance; Investing.com y MarketBeat estiman el 23 de diciembre)"
+    }
+  ],
+  "noticias": [
+    {
+      "titulo": "Micron stock price: MU surges 7% in Monday trading",
+      "fuente": "JournalArta",
+      "url": "https://journalarta.com/en/2026/12/01/micron-technology-shares-surge-7-in-monday-trading/",
+      "fecha": "2026-11-30",
+      "impacto": "positivo",
+      "nota": "La acción subió a 692,83 USD con una ganancia de 16,54% en cinco días, lo que sugiere un rebote tras la caída previa."
+    },
+    {
+      "titulo": "Micron downgraded to Neutral over data center risks, memory reductions: BNP",
+      "fuente": "Stockanalysis.com (noticias de MU)",
+      "url": "https://stockanalysis.com/stocks/mu/",
+      "fecha": "2026-11-24",
+      "impacto": "negativo",
+      "nota": "BNP Paribas rebajó la recomendación a neutral y recortó el precio objetivo más de la mitad, lo que pesó sobre la acción ese día."
+    },
+    {
+      "titulo": "Micron Technology declines 11% as AI stocks drop",
+      "fuente": "Seeking Alpha",
+      "url": "https://seekingalpha.com/symbol/MU",
+      "fecha": "2026-11-25",
+      "impacto": "negativo",
+      "nota": "La caída de más de 10% refleja el contagio de la venta de acciones de IA y el temor a un exceso de oferta de memoria."
+    },
+    {
+      "titulo": "Micron raises CEO Sanjay Mehrotra's security spending by more than 2,000%",
+      "fuente": "Seeking Alpha / News Corp",
+      "url": "https://seekingalpha.com/symbol/MU",
+      "fecha": "2026-11-25",
+      "impacto": "neutral",
+      "nota": "Un expediente de la SEC (DEF 14A del 24 de noviembre) muestra un fuerte aumento del presupuesto de seguridad del CEO, un tema de gobierno corporativo a vigilar sin impacto directo en el negocio."
+    },
+    {
+      "titulo": "Micron Technology (MU) Stock Price, News, Quote & History",
+      "fuente": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/MU/",
+      "fecha": "2026-11-30",
+      "impacto": "positivo",
+      "nota": "Yahoo muestra un alza de 6,48% el 30 de noviembre por expectativas de demanda de IA y fija la fecha de resultados el 17 de diciembre como la próxima gran prueba."
+    }
+  ],
+  "metricas": {}
+}
