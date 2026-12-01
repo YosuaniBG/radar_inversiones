@@ -177,7 +177,7 @@ def llamar_claude(prompt: str, modelo: str, max_busquedas: int) -> str:
     for _ in range(5):
         cuerpo = {
             "model": modelo,
-            "max_tokens": 4000,
+            "max_tokens": 8000,
             "system": SYSTEM,
             "messages": mensajes,
             "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": max_busquedas}],
@@ -197,6 +197,8 @@ def llamar_claude(prompt: str, modelo: str, max_busquedas: int) -> str:
             # Turno largo: se reenvía tal cual para que Claude continúe.
             mensajes = [mensajes[0], {"role": "assistant", "content": datos["content"]}]
             continue
+        if datos.get("stop_reason") == "max_tokens":
+            print("  aviso: la respuesta se cortó por max_tokens antes de terminar el JSON")
         return "".join(b.get("text", "") for b in datos.get("content", []) if b.get("type") == "text")
     raise RuntimeError("Claude no terminó el informe tras varias continuaciones")
 
@@ -205,8 +207,11 @@ def extraer_json(texto: str) -> dict:
     texto = re.sub(r"```(?:json)?", "", texto)
     i, j = texto.find("{"), texto.rfind("}")
     if i < 0 or j <= i:
-        raise ValueError("La respuesta no contiene JSON")
-    return json.loads(texto[i : j + 1])
+        raise ValueError(f"La respuesta no contiene JSON (recibidos {len(texto)} caracteres): {texto[:300]!r}")
+    try:
+        return json.loads(texto[i : j + 1])
+    except json.JSONDecodeError as e:
+        raise ValueError(f"JSON inválido ({e}): {texto[max(0, i):j + 1][:500]!r}") from e
 
 
 def armar_prompt(empresa: dict, mercado: dict | None, previo: dict | None) -> str:
