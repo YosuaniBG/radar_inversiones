@@ -3,7 +3,7 @@
 
 modelo: claude-haiku-5-5         # el más económico; usa claude-sonnet-5-5 si quieres informes más elaborados
 max_busquedas: 2                 # búsquedas web por empresa (cada una tiene costo)
-app_url: https://TU-USUARIO.github.io/radar-inversiones/   # aparece en el mensaje de Telegram
+app_url: https://YosuaniBG.github.io/radar_inversiones/   # aparece en el mensaje de Telegram
 telegram_en_cada_accion: false   # true = también avisa al agregar/actualizar una sola empresa
 
 empresas:
