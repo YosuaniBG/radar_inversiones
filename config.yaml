@@ -3,6 +3,5 @@ max_busquedas: 2
 app_url: https://YosuaniBG.github.io/radar_inversiones/
 telegram_en_cada_accion: false
 empresas:
-- ticker: MSFT
 - ticker: NVDA
   notas: demanda de chips para IA y competencia

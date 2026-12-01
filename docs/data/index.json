@@ -1,19 +1,6 @@
 {
-  "actualizado": "2026-12-01T03:17:45+00:00",
+  "actualizado": "2026-12-01T03:18:38+00:00",
   "empresas": [
-    {
-      "ticker": "MSFT",
-      "nombre": "Microsoft Corporation (NASDAQ: MSFT)",
-      "sentimiento": "neutral",
-      "actualizado": "2026-12-01T03:02:22+00:00",
-      "resumen": "Según las fuentes consultadas, MSFT cotizaba alrededor de 486 USD el 30 de noviembre de 2026, aproximadamente 13% por debajo de su máximo de 52 semanas (559.15 USD) y cerca de la parte baja de su rango reciente. Los fundamentales del último reporte trimestral fueron sólidos, con EPS de 4.74 USD sobre ingresos de 90.01 mil millones y Azure creciendo 43%, mientras que el consenso de analistas sigue siendo mayoritariamente de compra. Las noticias de la última semana son mixtas: hubo ventas de acciones por directivos, una reducción de posición por parte de un inversor institucional y señales técnicas de soporte sin un catalizador claro. Finnhub no devolvió datos de precio, perfil ni noticias, por lo que estas cifras provienen de la web y difieren ligeramente entre fuentes (entre 486.40 y 495.75 USD según la fecha y el sitio).",
-      "precio": 486.4,
-      "cambio_pct": null,
-      "moneda": "USD",
-      "historial": [
-        486.4
-      ]
-    },
     {
       "ticker": "NVDA",
       "nombre": "NVIDIA Corporation (NASDAQ: NVDA)",
