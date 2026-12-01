@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T03:18:38+00:00",
+  "actualizado": "2026-12-01T03:20:51+00:00",
   "empresas": [
     {
       "ticker": "NVDA",
@@ -11,6 +11,19 @@
       "cambio_pct": null,
       "moneda": "USD",
       "historial": []
+    },
+    {
+      "ticker": "ANT",
+      "nombre": "Anthropic, PBC (Clase A, NASDAQ: ANT)",
+      "sentimiento": "positivo",
+      "actualizado": "2026-12-01T03:20:51+00:00",
+      "resumen": "Anthropic salió a bolsa el 19-20 de noviembre de 2026 a 83 USD por acción y cayó por debajo de ese precio el 25 de noviembre por ventas de insiders. Desde entonces se recuperó: según KuCoin subió 15,86% el lunes 30 de noviembre hasta 106,45 USD, aunque Yahoo Finance reporta una subida de 14,28% y otras fuentes citan cifras distintas, por lo que el dato de cierre no está confirmado. Finnhub no devolvió datos de mercado para este ticker, así que las cifras provienen de fuentes web. Los ingresos del tercer trimestre de 2026 fueron de 16,96 mil millones USD, pero la empresa registró pérdidas netas grandes y la valoración de mercado ronda 1,23 billones USD.",
+      "precio": 106.45,
+      "cambio_pct": null,
+      "moneda": "USD",
+      "historial": [
+        106.45
+      ]
     }
   ]
 }

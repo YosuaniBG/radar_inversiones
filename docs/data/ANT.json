@@ -1,0 +1,90 @@
+{
+  "ticker": "ANT",
+  "nombre": "Anthropic, PBC (Clase A, NASDAQ: ANT)",
+  "sector": "Tecnología / Software de aplicaciones (inteligencia artificial)",
+  "actualizado": "2026-12-01T03:20:51+00:00",
+  "sentimiento": "positivo",
+  "precio": {
+    "actual": 106.45,
+    "cambio_pct": null,
+    "moneda": "USD",
+    "fuente": "búsqueda web (aprox.)"
+  },
+  "historial": [
+    {
+      "fecha": "2026-12-01",
+      "cierre": 106.45
+    }
+  ],
+  "resumen": "Anthropic salió a bolsa el 19-20 de noviembre de 2026 a 83 USD por acción y cayó por debajo de ese precio el 25 de noviembre por ventas de insiders. Desde entonces se recuperó: según KuCoin subió 15,86% el lunes 30 de noviembre hasta 106,45 USD, aunque Yahoo Finance reporta una subida de 14,28% y otras fuentes citan cifras distintas, por lo que el dato de cierre no está confirmado. Finnhub no devolvió datos de mercado para este ticker, así que las cifras provienen de fuentes web. Los ingresos del tercer trimestre de 2026 fueron de 16,96 mil millones USD, pero la empresa registró pérdidas netas grandes y la valoración de mercado ronda 1,23 billones USD.",
+  "cambios": "Primer informe",
+  "a_favor": [
+    "Ingresos del tercer trimestre de 2026 de 16,96 mil millones USD, según Yahoo Finance y TradingView.",
+    "El analista Dan Ives inició cobertura con calificación Outperform y precio objetivo de 120 USD, citando un crecimiento de ingresos desde 41 millones USD en 2023 hasta 17 mil millones USD en el tercer trimestre de 2026.",
+    "Analista Jeff Pu estima ingresos del cuarto trimestre de 2026 de 21,8 mil millones USD, en línea con el consenso, según Benzinga.",
+    "La acción superó el precio de salida a bolsa de 83 USD y, según reportes, alcanzó su mejor cierre post-IPO el 30 de noviembre.",
+    "Reportes de posibles acuerdos para un centro de datos en Corea del Sur y de una actualización de seguridad poscuántica fueron citados como catalizadores."
+  ],
+  "en_contra": [
+    "Según TradingView, el último BPA trimestral fue de 0,27 USD frente a una estimación de 1,45 USD, una sorpresa negativa de -81,72%.",
+    "Wallstreetzen reporta una pérdida neta de -23,29 mil millones USD en el tercer trimestre y de -120,9 mil mil millones USD en los últimos doce meses, lo que indica un negocio aún muy deficitario.",
+    "Las ventas de insiders impulsaron una caída por debajo del precio de salida a bolsa el 25 de noviembre.",
+    "HSBC inició cobertura con calificación Hold y precio objetivo de 90 USD, por debajo del precio de mercado reportado.",
+    "Según Stocktwits, el sentimiento de los inversores minoristas era bajista con alto volumen de mensajes."
+  ],
+  "riesgos": [
+    "Desbloqueo de acciones: según el prospecto, los accionistas no fundadores pueden vender otro 35% de sus tenencias tras los resultados anuales de 2026, lo que añade presión de oferta.",
+    "Volatilidad y valoración: la acción ha tenido caídas fuertes desde el salto de 15% y la valoración de unos 1,23 billones USD contrasta con pérdidas netas muy grandes.",
+    "Ejecución operativa y costos: un retraso de al menos seis semanas en el entrenamiento del próximo modelo y los altos costos de infraestructura pueden afectar el crecimiento.",
+    "Regulación de IA: el CEO propuso pruebas, auditorías y límites de desarrollo más estrictos, lo que podría afectar el ritmo de lanzamiento y los costos."
+  ],
+  "proximos_eventos": [
+    {
+      "fecha": "2027-02-24",
+      "evento": "Fecha estimada del primer reporte trimestral como empresa pública (cuarto trimestre y año completo 2026) según Investing.com; Yahoo Finance indica que la fecha aún no está confirmada."
+    }
+  ],
+  "noticias": [
+    {
+      "titulo": "Anthropic Stock Surges as Analyst Predicts Post-IPO Upside",
+      "fuente": "KuCoin",
+      "url": "https://www.kucoin.com/news/flash/anthropic-stock-surges-as-analyst-predicts-post-ipo-upside",
+      "fecha": "2026-12-01",
+      "impacto": "positivo",
+      "nota": "Dan Ives inició cobertura con Outperform y precio objetivo de 120 USD, lo que impulsó la acción casi 16% el lunes."
+    },
+    {
+      "titulo": "ANT Stock Tops $115 For First Time Since IPO Day",
+      "fuente": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/ant-stock-tops-115-first-173757798.html",
+      "fecha": "2026-11-30",
+      "impacto": "positivo",
+      "nota": "La acción superó 115 USD por primera vez desde el día del salto a bolsa, aunque el cierre citado por otras fuentes es menor, así que la cifra debe verificarse."
+    },
+    {
+      "titulo": "Anthropic Stock Jumps: What's Going On?",
+      "fuente": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63709242/anthropic-stock-jumps-whats-going-on",
+      "fecha": "2026-11-30",
+      "impacto": "positivo",
+      "nota": "Un analista proyecta ingresos del cuarto trimestre de 2026 de 21,8 mil millones USD, en línea con el consenso, lo que da a los alcistas una cifra concreta."
+    },
+    {
+      "titulo": "Anthropic delays training of its latest model for 6 weeks as part of safety push",
+      "fuente": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/quote/ANT/",
+      "fecha": "2026-11-30",
+      "impacto": "neutral",
+      "nota": "La pausa de seis semanas en el entrenamiento puede retrasar ingresos futuros, aunque la empresa lo presenta como una medida de seguridad."
+    },
+    {
+      "titulo": "Anthropic Stock (ANT) Plunges Below $83 IPO Price as Insider Sales Keep Crashing the Stock",
+      "fuente": "CNN Markets / TipRanks",
+      "url": "https://www.cnn.com/markets/stocks/ANT",
+      "fecha": "2026-11-25",
+      "impacto": "negativo",
+      "nota": "La acción cayó por debajo de su precio de salida a bolsa por ventas de insiders, lo que muestra la sensibilidad del título a la oferta de acciones."
+    }
+  ],
+  "metricas": {}
+}

@@ -5,3 +5,6 @@ telegram_en_cada_accion: false
 empresas:
 - ticker: NVDA
   notas: demanda de chips para IA y competencia
+- ticker: ANT
+  notas: Información sobre como le está yendo a la empresa, cualquier dato que me
+    ayude a tomar decisiones en cuanto a mi inversión en este activo
