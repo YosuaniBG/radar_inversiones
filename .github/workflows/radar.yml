@@ -1,0 +1,87 @@
+name: Radar de inversiones
+
+on:
+  schedule:
+    # 14:00 UTC = 6:00 a.m. en Tijuana (7:00 en horario de verano), lunes a viernes
+    - cron: "0 14 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "Qué hacer"
+        type: choice
+        options: [actualizar_todo, agregar, actualizar, quitar]
+        default: actualizar_todo
+      ticker:
+        description: "Ticker (para agregar, actualizar o quitar)"
+        required: false
+        default: ""
+      notas:
+        description: "Qué te interesa vigilar (opcional)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths: ["docs/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: radar
+  cancel-in-progress: false
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        if: github.event_name != 'push'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        if: github.event_name != 'push'
+        run: pip install -r requirements.txt
+
+      - name: Generar informes
+        if: github.event_name != 'push'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          # Las entradas pasan por variables de entorno, nunca directo al shell.
+          ACCION: ${{ inputs.accion || 'actualizar_todo' }}
+          TICKER: ${{ inputs.ticker }}
+          NOTAS: ${{ inputs.notas }}
+        run: python scripts/radar.py --accion "$ACCION" --ticker "$TICKER" --notas "$NOTAS"
+
+      - name: Guardar resultados en el repo
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "radar-bot@users.noreply.github.com"
+          git add docs/data config.yaml
+          if git diff --staged --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Radar: ${ACCION:-actualizar_todo} ${TICKER} $(date -u +%F)"
+          git pull --rebase
+          git push
+        env:
+          ACCION: ${{ inputs.accion }}
+          TICKER: ${{ inputs.ticker }}
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4

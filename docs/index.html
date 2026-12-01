@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0e16">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Radar">
+<title>Radar de Inversiones</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+  :root{
+    --bg:#0a0e16; --surface:#121826; --surface2:#19212f; --line:rgba(255,255,255,.07);
+    --text:#e9eef6; --muted:#8a95a8; --faint:#5d6779;
+    --up:#2fd38a; --up-bg:rgba(47,211,138,.12);
+    --down:#ff6b6b; --down-bg:rgba(255,107,107,.12);
+    --warn:#f5b84b; --warn-bg:rgba(245,184,75,.12);
+    --accent:#7c9cff; --accent-bg:rgba(124,156,255,.14);
+    --radius:18px;
+    --safe-top:env(safe-area-inset-top,0px); --safe-bottom:env(safe-area-inset-bottom,0px);
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;background:var(--bg);color:var(--text)}
+  body{font:15px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter",system-ui,Roboto,"Segoe UI",sans-serif;
+       -webkit-font-smoothing:antialiased;min-height:100vh;
+       background:radial-gradient(1200px 500px at 80% -10%,rgba(124,156,255,.10),transparent 60%),
+                  radial-gradient(900px 400px at -10% 0%,rgba(47,211,138,.06),transparent 60%),var(--bg)}
+  .num{font-variant-numeric:tabular-nums}
+  button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+  a{color:var(--accent);text-decoration:none}
+  .wrap{max-width:560px;margin:0 auto;padding:0 16px calc(110px + var(--safe-bottom))}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:20;padding:calc(10px + var(--safe-top)) 16px 10px;
+         background:rgba(10,14,22,.72);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);
+         border-bottom:1px solid var(--line)}
+  .hbar{max-width:560px;margin:0 auto;display:flex;align-items:center;gap:10px;min-height:44px}
+  .brand{display:flex;align-items:center;gap:10px;flex:1;min-width:0}
+  .logo{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;
+        background:linear-gradient(140deg,#7c9cff,#2fd38a);box-shadow:0 6px 18px rgba(124,156,255,.35)}
+  .brand h1{font-size:18px;margin:0;letter-spacing:-.01em}
+  .brand small{display:block;color:var(--muted);font-size:12px;margin-top:-1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .iconbtn{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--surface);border:1px solid var(--line)}
+  .iconbtn:active{transform:scale(.95)}
+  .iconbtn svg{width:20px;height:20px;stroke:var(--text)}
+  .spin svg{animation:spin 1s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  .banner{margin:14px 0 0;padding:10px 14px;border-radius:14px;background:var(--warn-bg);color:var(--warn);font-size:13px;border:1px solid rgba(245,184,75,.25)}
+
+  /* Summary */
+  .summary{display:flex;gap:8px;margin:16px 0 12px}
+  .stat{flex:1;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+  .stat b{display:block;font-size:20px;letter-spacing:-.02em}
+  .stat span{font-size:12px;color:var(--muted)}
+  .search{width:100%;padding:12px 14px 12px 40px;border-radius:14px;border:1px solid var(--line);background:var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='18' height='18' fill='none' stroke='%238a95a8' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='8' cy='8' r='6'/%3E%3Cpath d='m13 13 4 4'/%3E%3C/svg%3E") no-repeat 14px center;
+          color:var(--text);font:inherit;outline:none;margin-bottom:12px}
+  .search:focus{border-color:rgba(124,156,255,.5)}
+
+  /* Cards */
+  .list{display:flex;flex-direction:column;gap:10px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;display:block;color:inherit;
+        transition:transform .15s ease,background .15s}
+  .card:active{transform:scale(.985);background:var(--surface2)}
+  .row{display:flex;align-items:center;gap:12px}
+  .avatar{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;font-weight:700;font-size:13px;flex:none;letter-spacing:.02em}
+  .who{flex:1;min-width:0}
+  .who b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .who span{color:var(--muted);font-size:12.5px}
+  .spark{flex:none}
+  .px{text-align:right;flex:none;min-width:76px}
+  .px b{display:block;font-size:15px}
+  .pill{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;margin-top:3px}
+  .pill.up{color:var(--up);background:var(--up-bg)} .pill.down{color:var(--down);background:var(--down-bg)} .pill.flat{color:var(--muted);background:rgba(255,255,255,.06)}
+  .blurb{margin:10px 0 0;color:#b9c2d2;font-size:13.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .meta{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12px;color:var(--faint)}
+  .chip{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px}
+  .chip i{width:7px;height:7px;border-radius:50%;background:currentColor}
+  .chip.positivo{color:var(--up);background:var(--up-bg)} .chip.negativo{color:var(--down);background:var(--down-bg)} .chip.neutral{color:var(--warn);background:var(--warn-bg)}
+
+  .pending{opacity:.85;border-style:dashed}
+  .shimmer{height:10px;border-radius:6px;background:linear-gradient(90deg,#1a2233 0%,#263044 50%,#1a2233 100%);background-size:200% 100%;animation:sh 1.4s infinite}
+  @keyframes sh{to{background-position:-200% 0}}
+
+  .empty{text-align:center;padding:48px 20px;color:var(--muted)}
+  .empty b{display:block;color:var(--text);font-size:17px;margin-bottom:6px}
+
+  /* FAB */
+  .fab{position:fixed;right:max(18px,calc(50% - 262px));bottom:calc(22px + var(--safe-bottom));z-index:30;height:56px;padding:0 20px 0 16px;border-radius:18px;
+       display:flex;align-items:center;gap:8px;font-weight:650;color:#0a0e16;
+       background:linear-gradient(140deg,#9db4ff,#7c9cff);box-shadow:0 12px 30px rgba(124,156,255,.35)}
+  .fab:active{transform:scale(.96)}
+  .fab svg{width:22px;height:22px;stroke:#0a0e16}
+
+  /* Detail */
+  .back{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:14px;padding:14px 0 4px}
+  .back svg{width:18px;height:18px;stroke:currentColor}
+  .hero{padding:6px 0 4px}
+  .hero .tk{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px}
+  .hero h2{margin:6px 0 2px;font-size:24px;letter-spacing:-.02em}
+  .bigpx{font-size:36px;font-weight:700;letter-spacing:-.03em;margin:8px 0 0}
+  .chg{font-size:15px;font-weight:600}
+  .chg.up{color:var(--up)} .chg.down{color:var(--down)} .chg.flat{color:var(--muted)}
+  .chart{margin:12px -4px 6px}
+  .section{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin-top:12px}
+  .section h3{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:650}
+  .section p{margin:0;color:#c9d1de}
+  .bul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+  .bul li{display:flex;gap:10px;color:#c9d1de;font-size:14px}
+  .bul li:before{content:"";flex:none;width:18px;height:18px;border-radius:6px;margin-top:1px;background-repeat:no-repeat;background-position:center}
+  .bul.pro li:before{background-color:var(--up-bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%232fd38a' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 6.5 5 9.5 10 3'/%3E%3C/svg%3E")}
+  .bul.con li:before{background-color:var(--down-bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23ff6b6b' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M3 3l6 6M9 3 3 9'/%3E%3C/svg%3E")}
+  .bul.risk li:before{background-color:var(--warn-bg);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='none' stroke='%23f5b84b' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M6 2.5v4.5M6 9.5v.1'/%3E%3C/svg%3E")}
+  .two{display:grid;grid-template-columns:1fr;gap:12px}
+  .two .section{margin-top:0}
+  .detailgrid{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+  .news{display:flex;flex-direction:column}
+  .news a{display:block;padding:12px 0;border-top:1px solid var(--line);color:inherit}
+  .news a:first-child{border-top:0;padding-top:2px}
+  .news b{display:block;font-size:14.5px;font-weight:600;line-height:1.35}
+  .news small{display:flex;align-items:center;gap:6px;color:var(--faint);font-size:12px;margin-top:5px}
+  .news em{font-style:normal;color:#aeb8c8;font-size:13px;display:block;margin-top:4px}
+  .dot{width:7px;height:7px;border-radius:50%;flex:none}
+  .dot.positivo{background:var(--up)} .dot.negativo{background:var(--down)} .dot.neutral{background:var(--faint)}
+  .events{display:flex;flex-direction:column;gap:10px}
+  .ev{display:flex;gap:12px;align-items:center}
+  .ev .d{flex:none;min-width:62px;text-align:center;padding:6px 8px;border-radius:10px;background:var(--accent-bg);color:var(--accent);font-size:12px;font-weight:650}
+  .metrics{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .metric{background:var(--surface2);border-radius:12px;padding:10px 12px}
+  .metric span{display:block;font-size:11.5px;color:var(--muted)}
+  .metric b{font-size:15px}
+  .actions{display:flex;gap:10px;margin-top:16px}
+  .btn{flex:1;height:48px;border-radius:14px;font-weight:650;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--surface);border:1px solid var(--line)}
+  .btn.primary{background:var(--accent);color:#0a0e16;border:0}
+  .btn.danger{color:var(--down)}
+  .btn:active{transform:scale(.98)}
+  .btn:disabled{opacity:.5}
+  .disclaimer{color:var(--faint);font-size:12px;text-align:center;margin:22px 8px 0}
+
+  /* Sheet */
+  .scrim{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:40;opacity:0;pointer-events:none;transition:opacity .2s}
+  .scrim.on{opacity:1;pointer-events:auto}
+  .sheet{position:fixed;left:0;right:0;bottom:0;z-index:41;max-width:560px;margin:0 auto;background:#141b29;border:1px solid var(--line);border-bottom:0;
+         border-radius:24px 24px 0 0;padding:10px 18px calc(22px + var(--safe-bottom));transform:translateY(105%);visibility:hidden;transition:transform .28s cubic-bezier(.2,.8,.2,1),visibility 0s .28s}
+  .sheet.on{transform:none;visibility:visible;transition:transform .28s cubic-bezier(.2,.8,.2,1)}
+  .grab{width:40px;height:5px;border-radius:3px;background:#2b3547;margin:0 auto 14px}
+  .sheet h3{margin:0 0 4px;font-size:19px}
+  .sheet p{margin:0 0 14px;color:var(--muted);font-size:13.5px}
+  label{display:block;font-size:12.5px;color:var(--muted);margin:12px 0 6px}
+  input,textarea{width:100%;padding:13px 14px;border-radius:13px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit;outline:none}
+  input:focus,textarea:focus{border-color:rgba(124,156,255,.55)}
+  #tkin{font-size:20px;font-weight:700;letter-spacing:.04em}
+  #tkin::placeholder{font-size:15px;font-weight:400;letter-spacing:0;text-transform:none;color:var(--faint)}
+  .hint{font-size:12px;color:var(--faint);margin-top:6px}
+
+  /* Settings */
+  .set h2{font-size:22px;margin:16px 0 4px}
+  .set .section p{font-size:13.5px;color:var(--muted)}
+  .set ol{margin:8px 0 0;padding-left:18px;color:#c9d1de;font-size:13.5px}
+  .set ol li{margin:4px 0}
+
+  /* Toast */
+  .toast{position:fixed;left:50%;bottom:calc(92px + var(--safe-bottom));transform:translate(-50%,20px);z-index:60;opacity:0;pointer-events:none;
+         background:#e9eef6;color:#0a0e16;font-weight:600;font-size:14px;padding:11px 16px;border-radius:14px;max-width:calc(100% - 32px);box-shadow:0 10px 30px rgba(0,0,0,.4);transition:.25s}
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+  .fade{animation:fade .25s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hbar">
+    <div class="brand">
+      <div class="logo"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0a0e16" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
+      <div style="min-width:0"><h1>Radar</h1><small id="updated">Cargando…</small></div>
+    </div>
+    <button class="iconbtn" id="refresh" aria-label="Recargar"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></button>
+    <button class="iconbtn" id="gear" aria-label="Ajustes"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68 1.65 1.65 0 0 0 10 3.17V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
+  </div>
+</header>
+
+<main class="wrap" id="view"></main>
+
+<button class="fab" id="fab"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Empresa</button>
+
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true">
+  <div class="grab"></div>
+  <h3>Seguir una empresa</h3>
+  <p>Claude buscará noticias, datos y señales y te preparará su primer informe en unos minutos.</p>
+  <label for="tkin">Ticker</label>
+  <input id="tkin" placeholder="Ej. AAPL, NVDA, WALMEX.MX" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="12">
+  <div class="hint">Para la Bolsa Mexicana usa el sufijo .MX</div>
+  <label for="notas">¿Qué te interesa vigilar? <span style="color:var(--faint)">(opcional)</span></label>
+  <textarea id="notas" rows="2" placeholder="Ej. dividendos, deuda, competencia en IA…" maxlength="200"></textarea>
+  <div class="actions"><button class="btn" id="cancel">Cancelar</button><button class="btn primary" id="go">Analizar</button></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(() => {
+"use strict";
+
+/* ---------- Almacenamiento local seguro ---------- */
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem("radar." + k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem("radar." + k, JSON.stringify(v)); }catch(e){} }
+};
+
+/* ---------- Utilidades ---------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : null;
+const TICKER_RE = /^[A-Z0-9][A-Z0-9.\-]{0,11}$/;
+
+function money(v, cur){
+  if (v == null || isNaN(v)) return "—";
+  try{ return new Intl.NumberFormat("es-MX",{style:"currency",currency:cur||"USD",currencyDisplay:"narrowSymbol",maximumFractionDigits: v<1?4:2}).format(v); }
+  catch(e){ return v.toFixed(2); }
+}
+function pct(v){ if (v == null || isNaN(v)) return "—"; return (v>0?"+":"") + v.toFixed(2) + "%"; }
+function dir(v){ return v > 0.005 ? "up" : v < -0.005 ? "down" : "flat"; }
+function ago(iso){
+  if (!iso) return "";
+  const s = (Date.now() - new Date(iso).getTime())/1000;
+  if (s < 60) return "hace un momento";
+  if (s < 3600) return `hace ${Math.round(s/60)} min`;
+  if (s < 86400) return `hace ${Math.round(s/3600)} h`;
+  const d = Math.round(s/86400); return d === 1 ? "ayer" : `hace ${d} días`;
+}
+function fdate(s){
+  if (!s) return "";
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(s);
+  if (!m) return s;
+  return new Date(+m[1], +m[2]-1, +m[3]).toLocaleDateString("es-MX",{day:"numeric",month:"short"});
+}
+function hue(t){ let h=0; for (const c of t) h = (h*31 + c.charCodeAt(0)) % 360; return h; }
+function avatar(t){
+  const h = hue(t);
+  return `<div class="avatar" style="background:hsla(${h},70%,60%,.14);color:hsl(${h},80%,72%)">${esc(t.replace(/\..*/,"").slice(0,4))}</div>`;
+}
+const SENT = {positivo:"Positivo", neutral:"Neutral", negativo:"Negativo"};
+const chip = s => s && SENT[s] ? `<span class="chip ${s}"><i></i>${SENT[s]}</span>` : "";
+
+function spark(vals, w=56, h=28, big=false){
+  const v = (vals||[]).filter(x => typeof x === "number");
+  if (v.length < 2) return `<svg class="spark" width="${w}" height="${h}"></svg>`;
+  const min = Math.min(...v), max = Math.max(...v), r = (max-min) || 1, pad = big ? 6 : 2;
+  const pts = v.map((y,i) => [ (i/(v.length-1))*w, pad + (1-(y-min)/r)*(h-2*pad) ]);
+  const d = pts.map((p,i) => (i?"L":"M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+  const up = v[v.length-1] >= v[0], col = up ? "var(--up)" : "var(--down)", id = "g" + Math.random().toString(36).slice(2,8);
+  const area = big ? `<defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${up?"#2fd38a":"#ff6b6b"}" stop-opacity=".28"/><stop offset="1" stop-color="${up?"#2fd38a":"#ff6b6b"}" stop-opacity="0"/></linearGradient></defs><path d="${d} L${w} ${h} L0 ${h} Z" fill="url(#${id})"/>` : "";
+  const last = pts[pts.length-1];
+  return `<svg class="spark" width="100%" viewBox="0 0 ${w} ${h}" style="max-width:${big?"none":w+"px"}" preserveAspectRatio="none">${area}<path d="${d}" fill="none" stroke="${col}" stroke-width="${big?2.2:1.8}" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>${big?`<circle cx="${last[0]}" cy="${last[1]}" r="3.5" fill="${col}"/>`:""}</svg>`;
+}
+
+let toastT;
+function toast(msg){ const t = $("#toast"); t.textContent = msg; t.classList.add("on"); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove("on"), 3200); }
+
+/* ---------- Datos de ejemplo (modo demo) ---------- */
+function serie(seed, base, n=30, vol=.018, drift=.002){
+  let x = base, s = seed; const out = [];
+  for (let i=0;i<n;i++){ s = (s*9301+49297)%233280; const r = s/233280 - .5; x *= 1 + drift + r*vol*2; out.push(+x.toFixed(2)); }
+  return out;
+}
+const DEMO = (() => {
+  const mk = (t, nombre, sector, sent, seed, base, drift, resumen, cambios, pro, con, riesgos, eventos, noticias, metricas) => {
+    const h = serie(seed, base, 30, .02, drift);
+    const hoy = new Date();
+    const hist = h.map((c,i) => ({fecha: new Date(hoy - (29-i)*864e5).toISOString().slice(0,10), cierre:c}));
+    const cambio = (h[29]/h[28]-1)*100;
+    return { ticker:t, nombre, sector, sentimiento:sent, actualizado:new Date(Date.now()-3*3600e3).toISOString(),
+      precio:{actual:h[29], cambio_pct:+cambio.toFixed(2), moneda:"USD"}, historial:hist,
+      resumen, cambios, a_favor:pro, en_contra:con, riesgos, proximos_eventos:eventos, noticias, metricas };
+  };
+  const e = [
+    mk("ACME","Acme Robotics","Automatización industrial","positivo",7,142,.004,
+      "Acme reportó ingresos por encima de lo esperado impulsados por pedidos de robots para almacenes. La dirección elevó su guía anual y el mercado reaccionó con alzas moderadas.",
+      "Desde el último informe: nueva guía anual al alza y anuncio de recompra de acciones.",
+      ["Ingresos trimestrales +18% anual","Guía anual elevada","Programa de recompra de acciones"],
+      ["Márgenes presionados por costo de componentes","Valuación por encima del promedio del sector"],
+      ["Dependencia de un solo proveedor de chips","Desaceleración del gasto en logística"],
+      [{fecha:"2026-12-10",evento:"Día del inversionista"},{fecha:"2027-02-05",evento:"Reporte trimestral"}],
+      [{titulo:"Acme supera estimaciones y eleva su guía anual",fuente:"Ejemplo",url:"",fecha:"2026-11-26",impacto:"positivo",nota:"Señal de demanda sólida en su segmento principal."},
+       {titulo:"Proveedor clave de Acme anuncia alza de precios",fuente:"Ejemplo",url:"",fecha:"2026-11-24",impacto:"negativo",nota:"Podría reducir márgenes el próximo trimestre."}],
+      {"P/E":"31.4","Cap. de mercado":"$48.2 mil M","Máx. 52 sem.":"$151.20","Mín. 52 sem.":"$96.80"}),
+    mk("NOVA","Nova Energía","Energía renovable","neutral",21,38,.0005,
+      "Nova avanza en la construcción de dos parques solares, pero enfrenta retrasos regulatorios en uno de ellos. Los resultados fueron mixtos.",
+      "Sin cambios relevantes en la tesis; se confirmó el retraso del proyecto en Sonora.",
+      ["Cartera de proyectos contratados a largo plazo","Dividendo estable"],
+      ["Retraso regulatorio en un proyecto","Deuda elevada frente a sus pares"],
+      ["Tasas de interés altas encarecen el financiamiento"],
+      [{fecha:"2026-12-15",evento:"Pago de dividendo"}],
+      [{titulo:"Nova confirma retraso de seis meses en parque solar",fuente:"Ejemplo",url:"",fecha:"2026-11-25",impacto:"negativo",nota:"Desplaza ingresos esperados a 2027."}],
+      {"P/E":"18.9","Rend. dividendo":"3.4%","Beta":"0.82"}),
+    mk("LUMA","Luma Bio","Biotecnología","negativo",3,64,-.006,
+      "Luma cayó tras resultados poco concluyentes en la fase 2 de su tratamiento principal. La empresa tiene efectivo para unos 18 meses.",
+      "Desde el último informe: publicación de resultados de fase 2 y caída de la acción.",
+      ["Efectivo suficiente para ~18 meses","Segundo candidato en fase 1"],
+      ["Resultados de fase 2 sin significancia clara","Posible necesidad de nueva emisión de acciones"],
+      ["Riesgo regulatorio alto","Alta volatilidad"],
+      [{fecha:"2027-01-20",evento:"Presentación en congreso médico"}],
+      [{titulo:"Luma Bio presenta datos mixtos de fase 2",fuente:"Ejemplo",url:"",fecha:"2026-11-27",impacto:"negativo",nota:"El mercado duda de que el tratamiento avance a fase 3."}],
+      {"Cap. de mercado":"$2.1 mil M","Beta":"1.74"})
+  ];
+  const empresas = Object.fromEntries(e.map(x => [x.ticker, x]));
+  const index = { actualizado: new Date(Date.now()-3*3600e3).toISOString(),
+    empresas: e.map(x => ({ticker:x.ticker,nombre:x.nombre,sentimiento:x.sentimiento,actualizado:x.actualizado,resumen:x.resumen,
+      precio:x.precio.actual,cambio_pct:x.precio.cambio_pct,moneda:"USD",historial:x.historial.map(h=>h.cierre)})) };
+  return {index, empresas};
+})();
+
+/* ---------- Estado y carga ---------- */
+const state = { index:null, demo:false, cache:{}, pending: store.get("pendientes", []), q:"" };
+
+async function loadIndex(){
+  try{
+    const r = await fetch("data/index.json?t=" + Date.now(), {cache:"no-store"});
+    if (!r.ok) throw new Error(r.status);
+    state.index = await r.json(); state.demo = false;
+  }catch(e){
+    if (!state.index || state.demo){ state.index = DEMO.index; state.demo = true; }
+  }
+  state.cache = {};
+  checkPending();
+}
+async function loadCompany(t){
+  if (state.demo) return DEMO.empresas[t] || null;
+  if (state.cache[t]) return state.cache[t];
+  try{
+    const r = await fetch(`data/${encodeURIComponent(t)}.json?t=${Date.now()}`, {cache:"no-store"});
+    if (!r.ok) throw 0; return (state.cache[t] = await r.json());
+  }catch(e){ return null; }
+}
+
+/* ---------- GitHub: disparar el workflow ---------- */
+function gh(){ return store.get("github", {}); }
+async function dispatch(accion, ticker="", notas=""){
+  const c = gh();
+  if (state.demo && !c.token){ toast("Modo demo: configura GitHub en Ajustes para analizar empresas reales"); return false; }
+  if (!c.owner || !c.repo || !c.token){ toast("Primero configura GitHub en Ajustes"); location.hash = "#/ajustes"; return false; }
+  const r = await fetch(`https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/actions/workflows/radar.yml/dispatches`, {
+    method:"POST",
+    headers:{ "Authorization":"Bearer " + c.token, "Accept":"application/vnd.github+json", "X-GitHub-Api-Version":"2022-11-28" },
+    body: JSON.stringify({ ref: c.branch || "main", inputs:{ accion, ticker, notas } })
+  }).catch(() => null);
+  if (!r || r.status !== 204){
+    const msg = !r ? "Sin conexión" : r.status === 401 ? "Token inválido" : r.status === 403 ? "El token no tiene permiso de Actions" : r.status === 404 ? "No se encontró el repo o el workflow" : "Error " + r.status;
+    toast(msg); return false;
+  }
+  if (ticker){
+    state.pending = state.pending.filter(p => p.ticker !== ticker).concat({ticker, accion, desde: new Date().toISOString()});
+    store.set("pendientes", state.pending);
+  }
+  startPolling();
+  return true;
+}
+function checkPending(){
+  if (!state.pending.length || state.demo) return;
+  const idx = Object.fromEntries((state.index?.empresas||[]).map(e => [e.ticker, e]));
+  const before = state.pending.length, now = Date.now();
+  state.pending = state.pending.filter(p => {
+    const e = idx[p.ticker];
+    if (p.accion === "quitar"){ if (!e){ toast(`${p.ticker} eliminada`); return false; } }
+    else if (e && new Date(e.actualizado) > new Date(p.desde)){ toast(`Informe de ${p.ticker} listo`); return false; }
+    if (now - new Date(p.desde) > 20*60e3){ toast(`${p.ticker}: tardó demasiado, revisa la pestaña Actions en GitHub`); return false; }
+    return true;
+  });
+  if (state.pending.length !== before) store.set("pendientes", state.pending);
+}
+let pollT;
+function startPolling(){
+  clearInterval(pollT);
+  pollT = setInterval(async () => {
+    if (!state.pending.length){ clearInterval(pollT); return; }
+    await loadIndex(); render();
+  }, 25000);
+}
+
+/* ---------- Vistas ---------- */
+function vHome(){
+  const all = state.index?.empresas || [];
+  const q = state.q.trim().toUpperCase();
+  const list = all.filter(e => !q || e.ticker.includes(q) || (e.nombre||"").toUpperCase().includes(q));
+  const ups = all.filter(e => e.cambio_pct > 0).length, downs = all.filter(e => e.cambio_pct < 0).length;
+  const pend = state.pending.filter(p => p.accion !== "quitar" && !all.some(e => e.ticker === p.ticker && new Date(e.actualizado) > new Date(p.desde)));
+  const pendNew = pend.filter(p => !all.some(e => e.ticker === p.ticker));
+  const pendUpd = new Set(pend.map(p => p.ticker));
+
+  let h = state.demo ? `<div class="banner">Modo demo · datos ficticios. Conecta tu repositorio en Ajustes para ver tus empresas.</div>` : "";
+  h += `<div class="summary">
+    <div class="stat"><b class="num">${all.length}</b><span>Siguiendo</span></div>
+    <div class="stat"><b class="num" style="color:var(--up)">${ups}</b><span>Al alza hoy</span></div>
+    <div class="stat"><b class="num" style="color:var(--down)">${downs}</b><span>A la baja</span></div></div>`;
+  if (all.length > 3) h += `<input class="search" id="q" placeholder="Buscar empresa" value="${esc(state.q)}">`;
+  h += `<div class="list">`;
+  for (const p of pendNew) h += `<div class="card pending"><div class="row">${avatar(p.ticker)}<div class="who"><b>${esc(p.ticker)}</b><span>Claude está analizando…</span></div></div><div style="margin-top:12px" class="shimmer"></div><div style="margin-top:8px;width:60%" class="shimmer"></div></div>`;
+  for (const e of list){
+    h += `<a class="card fade" href="#/e/${encodeURIComponent(e.ticker)}">
+      <div class="row">${avatar(e.ticker)}
+        <div class="who"><b>${esc(e.nombre || e.ticker)}</b><span>${esc(e.ticker)}</span></div>
+        ${spark(e.historial)}
+        <div class="px"><b class="num">${money(e.precio, e.moneda)}</b><span class="pill num ${dir(e.cambio_pct)}">${pct(e.cambio_pct)}</span></div>
+      </div>
+      ${e.resumen ? `<p class="blurb">${esc(e.resumen)}</p>` : ""}
+      <div class="meta">${chip(e.sentimiento)}<span>${pendUpd.has(e.ticker) ? "Actualizando…" : esc(ago(e.actualizado))}</span></div>
+    </a>`;
+  }
+  h += `</div>`;
+  if (!all.length && !pendNew.length) h += `<div class="empty"><b>Aún no sigues ninguna empresa</b>Toca “Empresa” para agregar la primera.</div>`;
+  else if (!list.length && q) h += `<div class="empty">Sin resultados para “${esc(state.q)}”</div>`;
+  h += `<p class="disclaimer">Información generada con IA a partir de fuentes públicas. No es una recomendación de inversión.</p>`;
+  return h;
+}
+
+async function vDetail(t){
+  const d = await loadCompany(t);
+  if (!d) return `<a class="back" href="#/">${backIco}Volver</a><div class="empty"><b>No se encontró ${esc(t)}</b>Puede que el informe aún se esté generando.</div>`;
+  const p = d.precio || {}, hist = (d.historial||[]).map(x => x.cierre);
+  const first = hist[0], last = hist[hist.length-1];
+  const periodo = hist.length > 1 && first ? ((last/first-1)*100) : null;
+  const list = (arr, cls) => (arr && arr.length) ? `<ul class="bul ${cls}">${arr.map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : `<p style="color:var(--faint)">Nada destacado.</p>`;
+  const busy = state.pending.some(x => x.ticker === t);
+  let h = `<a class="back" href="#/">${backIco}Empresas</a>
+  <div class="hero fade">
+    <div class="tk">${avatar(d.ticker)}<div><div style="color:var(--text);font-weight:650">${esc(d.ticker)}</div>${esc(d.sector||"")}</div></div>
+    <h2>${esc(d.nombre||d.ticker)}</h2>
+    <div class="bigpx num">${money(p.actual, p.moneda)}</div>
+    <div class="chg num ${dir(p.cambio_pct)}">${pct(p.cambio_pct)} hoy${periodo!=null ? ` <span style="color:var(--faint);font-weight:500">· ${pct(periodo)} en ${hist.length} días</span>` : ""}</div>
+    <div class="chart">${spark(hist, 340, 120, true)}</div>
+    <div class="meta" style="margin-top:0">${chip(d.sentimiento)}<span>Informe ${esc(ago(d.actualizado))}</span></div>
+  </div>
+  <div class="detailgrid">
+    <div class="section"><h3>Resumen</h3><p>${esc(d.resumen)}</p></div>
+    ${d.cambios ? `<div class="section"><h3>Qué cambió</h3><p>${esc(d.cambios)}</p></div>` : ""}
+    <div class="two">
+      <div class="section"><h3>A favor</h3>${list(d.a_favor,"pro")}</div>
+      <div class="section"><h3>En contra</h3>${list(d.en_contra,"con")}</div>
+    </div>
+    ${(d.riesgos||[]).length ? `<div class="section"><h3>Riesgos a vigilar</h3>${list(d.riesgos,"risk")}</div>` : ""}
+    ${(d.proximos_eventos||[]).length ? `<div class="section"><h3>Próximos eventos</h3><div class="events">${d.proximos_eventos.map(e => `<div class="ev"><div class="d">${esc(fdate(e.fecha))}</div><div>${esc(e.evento)}</div></div>`).join("")}</div></div>` : ""}
+    ${(d.noticias||[]).length ? `<div class="section"><h3>Noticias</h3><div class="news">${d.noticias.map(n => {
+        const u = safeUrl(n.url);
+        const inner = `<b>${esc(n.titulo)}</b>${n.nota ? `<em>${esc(n.nota)}</em>` : ""}<small><span class="dot ${esc(n.impacto||"neutral")}"></span>${esc(n.fuente||"")}${n.fecha ? " · " + esc(fdate(n.fecha)) : ""}</small>`;
+        return u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${inner}</a>` : `<a>${inner}</a>`;
+      }).join("")}</div></div>` : ""}
+    ${d.metricas && Object.keys(d.metricas).length ? `<div class="section"><h3>Métricas</h3><div class="metrics">${Object.entries(d.metricas).map(([k,v]) => `<div class="metric"><span>${esc(k)}</span><b class="num">${esc(v)}</b></div>`).join("")}</div></div>` : ""}
+  </div>
+  <div class="actions">
+    <button class="btn primary" id="upd" ${busy?"disabled":""}>${busy ? "Actualizando…" : "Actualizar ahora"}</button>
+    <button class="btn danger" id="del" style="flex:.6">Dejar de seguir</button>
+  </div>
+  <p class="disclaimer">Información generada con IA a partir de fuentes públicas. Verifica antes de decidir; no es una recomendación de inversión.</p>`;
+  return h;
+}
+const backIco = `<svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>`;
+
+function vSettings(){
+  const c = gh();
+  return `<div class="set fade"><a class="back" href="#/">${backIco}Volver</a><h2>Ajustes</h2>
+  <div class="section"><h3>Conexión con GitHub</h3>
+    <p>La app le pide a tu repositorio que ejecute el análisis. El token se guarda solo en este teléfono.</p>
+    <label>Usuario u organización</label><input id="s_owner" value="${esc(c.owner||"")}" placeholder="tu-usuario" autocapitalize="off" spellcheck="false">
+    <label>Repositorio</label><input id="s_repo" value="${esc(c.repo||"")}" placeholder="radar-inversiones" autocapitalize="off" spellcheck="false">
+    <label>Rama</label><input id="s_branch" value="${esc(c.branch||"main")}" autocapitalize="off" spellcheck="false">
+    <label>Token (fine-grained)</label><input id="s_token" type="password" value="${esc(c.token||"")}" placeholder="github_pat_…" autocapitalize="off" spellcheck="false">
+    <div class="actions"><button class="btn" id="s_test">Probar</button><button class="btn primary" id="s_save">Guardar</button></div>
+  </div>
+  <div class="section"><h3>Cómo crear el token</h3><ol>
+    <li>GitHub → Settings → Developer settings → Fine-grained tokens.</li>
+    <li>Repository access: <b>solo</b> tu repo del radar.</li>
+    <li>Permissions → Actions: <b>Read and write</b>. Nada más.</li>
+  </ol></div>
+  <div class="section"><h3>Instalar en el teléfono</h3><ol>
+    <li>iPhone (Safari): Compartir → “Agregar a inicio”.</li>
+    <li>Android (Chrome): menú ⋮ → “Instalar app”.</li>
+  </ol></div></div>`;
+}
+
+/* ---------- Router ---------- */
+async function render(){
+  const v = $("#view"), hash = location.hash || "#/";
+  $("#fab").style.display = hash.startsWith("#/e/") || hash === "#/ajustes" ? "none" : "";
+  $("#updated").textContent = state.index?.actualizado ? `Actualizado ${ago(state.index.actualizado)}` : "Sin datos";
+  if (hash === "#/ajustes"){ v.innerHTML = vSettings(); bindSettings(); }
+  else if (hash.startsWith("#/e/")){
+    const t = decodeURIComponent(hash.slice(4));
+    v.innerHTML = await vDetail(t);
+    $("#upd")?.addEventListener("click", async e => { e.target.disabled = true; if (await dispatch("actualizar", t)){ toast("Pedí un informe nuevo · tarda unos minutos"); render(); } else e.target.disabled = false; });
+    $("#del")?.addEventListener("click", async () => {
+      if ($("#del").dataset.ok !== "1"){ $("#del").dataset.ok = "1"; $("#del").textContent = "¿Seguro? Toca otra vez"; return; }
+      if (await dispatch("quitar", t)){ toast(`Quitando ${t}…`); location.hash = "#/"; }
+    });
+  } else {
+    v.innerHTML = vHome();
+    const q = $("#q"); if (q){ q.addEventListener("input", () => { state.q = q.value; const pos = q.selectionStart; render().then(() => { const n = $("#q"); n.focus(); n.setSelectionRange(pos,pos); }); }); }
+  }
+}
+function bindSettings(){
+  const read = () => ({ owner:$("#s_owner").value.trim(), repo:$("#s_repo").value.trim(), branch:$("#s_branch").value.trim()||"main", token:$("#s_token").value.trim() });
+  $("#s_save").onclick = () => { store.set("github", read()); toast("Guardado"); };
+  $("#s_test").onclick = async () => {
+    const c = read();
+    const r = await fetch(`https://api.github.com/repos/${encodeURIComponent(c.owner)}/${encodeURIComponent(c.repo)}/actions/workflows/radar.yml`, { headers:{ Authorization:"Bearer " + c.token, Accept:"application/vnd.github+json" } }).catch(() => null);
+    toast(!r ? "Sin conexión" : r.ok ? "Conexión correcta ✓" : r.status === 404 ? "No encuentro el repo o el workflow" : r.status === 401 ? "Token inválido" : "Error " + r.status);
+  };
+}
+
+/* ---------- Hoja para agregar ---------- */
+function openSheet(on){
+  $("#sheet").classList.toggle("on", on); $("#scrim").classList.toggle("on", on);
+  if (on) setTimeout(() => $("#tkin").focus(), 250);
+}
+$("#fab").onclick = () => openSheet(true);
+$("#cancel").onclick = $("#scrim").onclick = () => openSheet(false);
+$("#tkin").addEventListener("input", e => { e.target.value = e.target.value.toUpperCase().replace(/\s/g,""); });
+$("#go").onclick = async () => {
+  const t = $("#tkin").value.trim().toUpperCase(), n = $("#notas").value.trim();
+  if (!TICKER_RE.test(t)){ toast("Escribe un ticker válido, p. ej. MSFT"); return; }
+  if ((state.index?.empresas||[]).some(e => e.ticker === t) && !state.demo){ location.hash = "#/e/" + encodeURIComponent(t); openSheet(false); return; }
+  $("#go").disabled = true;
+  const ok = await dispatch("agregar", t, n);
+  $("#go").disabled = false;
+  if (ok){ openSheet(false); $("#tkin").value = ""; $("#notas").value = ""; toast(`Analizando ${t} · listo en unos minutos`); location.hash = "#/"; render(); }
+};
+
+$("#gear").onclick = () => { location.hash = location.hash === "#/ajustes" ? "#/" : "#/ajustes"; };
+$("#refresh").onclick = async () => { const b = $("#refresh"); b.classList.add("spin"); await loadIndex(); await render(); b.classList.remove("spin"); toast("Al día"); };
+window.addEventListener("hashchange", () => { render(); window.scrollTo(0,0); });
+document.addEventListener("visibilitychange", async () => { if (!document.hidden){ await loadIndex(); render(); } });
+
+(async () => { await loadIndex(); await render(); if (state.pending.length) startPolling(); })();
+
+if ("serviceWorker" in navigator && location.protocol === "https:"){
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+}
+})();
+</script>
+</body>
+</html>
