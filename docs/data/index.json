@@ -1,17 +1,6 @@
 {
-  "actualizado": "2026-12-01T03:02:54+00:00",
+  "actualizado": "2026-12-01T03:17:45+00:00",
   "empresas": [
-    {
-      "ticker": "AAPL",
-      "nombre": "Apple Inc.",
-      "sentimiento": "neutral",
-      "actualizado": "2026-12-01T03:01:48+00:00",
-      "resumen": "Apple cerró el trimestre de septiembre de 2026 con ingresos de 114.500 millones de dólares, un 12% más que un año antes, y el iPhone creció un 17,5% hasta 57.600 millones. Servicios alcanzó 31.600 millones con un margen bruto de 76%, pero la guía para el trimestre de diciembre apunta a un margen bruto de 45%-46% por el alza de costos de memoria. En los últimos días pesan la demanda legal de OpenAI por secretos comerciales y un caso antimonopolio en Chile, mientras que el precio no pudo confirmarse con una fuente fiable para hoy (los datos de Finnhub llegaron vacíos).",
-      "precio": null,
-      "cambio_pct": null,
-      "moneda": "USD",
-      "historial": []
-    },
     {
       "ticker": "MSFT",
       "nombre": "Microsoft Corporation (NASDAQ: MSFT)",
