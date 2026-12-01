@@ -1,1 +1,40 @@
-{"actualizado": null, "empresas": []}
+{
+  "actualizado": "2026-12-01T03:02:54+00:00",
+  "empresas": [
+    {
+      "ticker": "AAPL",
+      "nombre": "Apple Inc.",
+      "sentimiento": "neutral",
+      "actualizado": "2026-12-01T03:01:48+00:00",
+      "resumen": "Apple cerró el trimestre de septiembre de 2026 con ingresos de 114.500 millones de dólares, un 12% más que un año antes, y el iPhone creció un 17,5% hasta 57.600 millones. Servicios alcanzó 31.600 millones con un margen bruto de 76%, pero la guía para el trimestre de diciembre apunta a un margen bruto de 45%-46% por el alza de costos de memoria. En los últimos días pesan la demanda legal de OpenAI por secretos comerciales y un caso antimonopolio en Chile, mientras que el precio no pudo confirmarse con una fuente fiable para hoy (los datos de Finnhub llegaron vacíos).",
+      "precio": null,
+      "cambio_pct": null,
+      "moneda": "USD",
+      "historial": []
+    },
+    {
+      "ticker": "MSFT",
+      "nombre": "Microsoft Corporation (NASDAQ: MSFT)",
+      "sentimiento": "neutral",
+      "actualizado": "2026-12-01T03:02:22+00:00",
+      "resumen": "Según las fuentes consultadas, MSFT cotizaba alrededor de 486 USD el 30 de noviembre de 2026, aproximadamente 13% por debajo de su máximo de 52 semanas (559.15 USD) y cerca de la parte baja de su rango reciente. Los fundamentales del último reporte trimestral fueron sólidos, con EPS de 4.74 USD sobre ingresos de 90.01 mil millones y Azure creciendo 43%, mientras que el consenso de analistas sigue siendo mayoritariamente de compra. Las noticias de la última semana son mixtas: hubo ventas de acciones por directivos, una reducción de posición por parte de un inversor institucional y señales técnicas de soporte sin un catalizador claro. Finnhub no devolvió datos de precio, perfil ni noticias, por lo que estas cifras provienen de la web y difieren ligeramente entre fuentes (entre 486.40 y 495.75 USD según la fecha y el sitio).",
+      "precio": 486.4,
+      "cambio_pct": null,
+      "moneda": "USD",
+      "historial": [
+        486.4
+      ]
+    },
+    {
+      "ticker": "NVDA",
+      "nombre": "NVIDIA Corporation (NASDAQ: NVDA)",
+      "sentimiento": "negativo",
+      "actualizado": "2026-12-01T03:02:54+00:00",
+      "resumen": "Las noticias de los últimos días están dominadas por el escrutinio regulatorio: Jensen Huang comparecerá ante comisiones del Congreso de EE. UU. por presuntas fallas en los controles de exportación de chips avanzados a China, y Nvidia endureció sus reglas de acceso a sus chips y creó un puesto de director de cumplimiento. Al mismo tiempo, la competencia de chips propios de Amazon, Microsoft y Google se intensifica, y la acción ha tenido caídas recientes frente a sus máximos. La demanda de chips de IA sigue descrita como sólida, pero Finnhub no devolvió precio, perfil ni métricas, por lo que no se pudo confirmar el precio actual; las fuentes también discrepan sobre la magnitud de la caída.",
+      "precio": null,
+      "cambio_pct": null,
+      "moneda": "USD",
+      "historial": []
+    }
+  ]
+}

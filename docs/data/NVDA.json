@@ -1,0 +1,93 @@
+{
+  "ticker": "NVDA",
+  "nombre": "NVIDIA Corporation (NASDAQ: NVDA)",
+  "sector": "Semiconductores e infraestructura de inteligencia artificial (chips para centros de datos)",
+  "actualizado": "2026-12-01T03:02:54+00:00",
+  "sentimiento": "negativo",
+  "precio": {
+    "actual": null,
+    "cambio_pct": null,
+    "moneda": "USD",
+    "fuente": "búsqueda web (aprox.)"
+  },
+  "historial": [],
+  "resumen": "Las noticias de los últimos días están dominadas por el escrutinio regulatorio: Jensen Huang comparecerá ante comisiones del Congreso de EE. UU. por presuntas fallas en los controles de exportación de chips avanzados a China, y Nvidia endureció sus reglas de acceso a sus chips y creó un puesto de director de cumplimiento. Al mismo tiempo, la competencia de chips propios de Amazon, Microsoft y Google se intensifica, y la acción ha tenido caídas recientes frente a sus máximos. La demanda de chips de IA sigue descrita como sólida, pero Finnhub no devolvió precio, perfil ni métricas, por lo que no se pudo confirmar el precio actual; las fuentes también discrepan sobre la magnitud de la caída.",
+  "cambios": "Primer informe",
+  "a_favor": [
+    "Según Wellstrack, Nvidia habría tenido cerca de 78% del mercado de chips de IA de gama alta en el segundo trimestre de 2026, aunque rivales como Broadcom, Marvell y AMD ganan terreno.",
+    "Un análisis citado por Emergent estima que el gasto en chips de IA para centros de datos podría superar los 150.000 millones de dólares anuales hacia 2028, frente a unos 50.000 millones en 2025.",
+    "Según un listado de noticias de TradingView, Needham mantiene la recomendación de compra sobre NVIDIA con precio objetivo de 200 dólares.",
+    "Según Finexus, la demanda fuera de China sostiene la perspectiva de resultados a corto plazo de Nvidia.",
+    "Nvidia anunció un director de cumplimiento normativo que supervisará los controles de exportación, lo que puede reducir riesgo regulatorio futuro."
+  ],
+  "en_contra": [
+    "Reuters, citado por Finexus, indica que las restricciones de exportación de Estados Unidos han bloqueado de facto las ventas de sus aceleradores más avanzados a clientes chinos, un mercado de unos 70.000 millones de dólares a precios de lista; es demanda potencial, no pedidos firmes.",
+    "Amazon (Trainium) y Microsoft (Maia 200) ya procesan cargas de trabajo con sus propios chips, y Maia 300 se espera en 2027; esto puede erosionar el poder de fijación de precios de Nvidia.",
+    "Benzinga reportó que la acción cayó más de 2% en la preapertura del lunes 30 de noviembre y ha perdido 16,36% en los últimos 12 meses.",
+    "TechBuzz describe una caída de unos 40% y la racha perdedora más larga desde 2008, con la acción cerca de 150 dólares; esta cifra no coincide con la caída de 12 meses de Benzinga y debe verificarse.",
+    "Michael Burry advirtió sobre el riesgo de la acción tras un reporte de caída de 40% en los precios de alquiler de chips de IA (titular de Google Finance)."
+  ],
+  "riesgos": [
+    "Resultado de las comparecencias de Jensen Huang en el Congreso y posibles nuevas sanciones o restricciones de exportación.",
+    "Investigación sobre posible contrabando de chips a China a través de intermediarios como Megaspeed y servicios de computación en la nube.",
+    "Avance de los chips propios de hiperescalares (Amazon, Google, Microsoft) y pérdida de cuota o de poder de precios.",
+    "Ciclo de gasto en IA: si los precios de alquiler de GPU caen o el retorno de la inversión en IA se cuestiona, la demanda podría moderarse."
+  ],
+  "proximos_eventos": [
+    {
+      "fecha": "2026-12-02",
+      "evento": "Inicio de comparecencias de Jensen Huang ante comisiones de la Cámara de Representantes y del Senado de EE. UU. sobre controles de exportación a China (según El Economista, 'desde mañana')."
+    }
+  ],
+  "noticias": [
+    {
+      "titulo": "Nvidia responde a presión de Washington y endurece reglas de acceso a sus chips",
+      "fuente": "EFE / ABC Noticias",
+      "url": "https://abcnoticias.mx/global/2026/11/30/nvidia-responde-a-presion-de-washington-y-endurece-reglas-de-acceso-a-sus-chips-297091.html",
+      "fecha": "2026-11-30",
+      "impacto": "neutral",
+      "nota": "Nvidia aplicará en todo el mundo las nuevas reglas de acceso remoto a la nube y creó un puesto de cumplimiento, lo que añade costos y fricción comercial, pero reduce riesgo regulatorio futuro."
+    },
+    {
+      "titulo": "Bolsa hoy e Ibex 35, en directo: Wall Street y la semana clave para Nvidia",
+      "fuente": "El Economista",
+      "url": "https://eleconomista.es/flash/20261201",
+      "fecha": "2026-12-01",
+      "impacto": "negativo",
+      "nota": "Jensen Huang deberá responder en el Congreso sobre presuntas fallas en los controles de exportación y posible contrabando de chips avanzados a China, lo que concentra la atención del mercado."
+    },
+    {
+      "titulo": "Nvidia Stock Edges Lower Ahead of Jensen Huang's Congressional Hearings",
+      "fuente": "Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/11/63697676/nvidia-stock-edges-lower-ahead-of-jensen-huangs-congressional-hearings",
+      "fecha": "2026-11-30",
+      "impacto": "negativo",
+      "nota": "La acción cayó en preapertura por el escrutinio del Congreso y por la competencia creciente de Amazon Trainium, y acumula una pérdida de 16,36% en 12 meses."
+    },
+    {
+      "titulo": "U.S. Export Ban Opens $70 B Chinese AI Chip Market, Threatening Nvidia's Long-Term Edge",
+      "fuente": "Finexus",
+      "url": "https://api.finexus.net/api/news/earnings/130489/html",
+      "fecha": "2026-11-29",
+      "impacto": "negativo",
+      "nota": "Reuters estima que empresas chinas mostraron interés en más de seis millones de tarjetas de Nvidia (unos 70.000 millones de dólares a precios de lista), pero las restricciones impiden esas ventas y favorecen alternativas locales."
+    },
+    {
+      "titulo": "Nvidia faces rising competition from custom AI chips at Amazon, Microsoft, and Anthropic",
+      "fuente": "NewsMinimalist",
+      "url": "https://www.newsminimalist.com/articles/nvidia-faces-rising-competition-from-custom-ai-chips-at-amazon-microsoft-and-anthropic-2114a700",
+      "fecha": "2025-11-25",
+      "impacto": "negativo",
+      "nota": "El artículo indica que Nvidia controla cerca de 80% del mercado de chips de IA, pero que los chips propios de sus clientes podrían reducir su participación y poder de precios; la fecha es aproximada según el buscador."
+    },
+    {
+      "titulo": "Nvidia's Trillion-Dollar AI Pivot: From Gaming to Global Dominance",
+      "fuente": "TechBuzz",
+      "url": "https://www.techbuzz.ai/articles/nvidia-s-trillion-dollar-ai-pivot-from-gaming-to-global-dominance",
+      "fecha": "2026-12-01",
+      "impacto": "negativo",
+      "nota": "Describe una caída de unos 40% pese a resultados sólidos del tercer trimestre y presión regulatoria y competitiva, pero sus cifras de caída difieren de otras fuentes y deben verificarse."
+    }
+  ],
+  "metricas": {}
+}

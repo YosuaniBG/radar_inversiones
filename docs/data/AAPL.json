@@ -1,0 +1,81 @@
+{
+  "ticker": "AAPL",
+  "nombre": "Apple Inc.",
+  "sector": "Tecnología: hardware, software y servicios digitales (NASDAQ: AAPL)",
+  "actualizado": "2026-12-01T03:01:48+00:00",
+  "sentimiento": "neutral",
+  "precio": {
+    "actual": null,
+    "cambio_pct": null,
+    "moneda": "USD",
+    "fuente": "búsqueda web (aprox.)"
+  },
+  "historial": [],
+  "resumen": "Apple cerró el trimestre de septiembre de 2026 con ingresos de 114.500 millones de dólares, un 12% más que un año antes, y el iPhone creció un 17,5% hasta 57.600 millones. Servicios alcanzó 31.600 millones con un margen bruto de 76%, pero la guía para el trimestre de diciembre apunta a un margen bruto de 45%-46% por el alza de costos de memoria. En los últimos días pesan la demanda legal de OpenAI por secretos comerciales y un caso antimonopolio en Chile, mientras que el precio no pudo confirmarse con una fuente fiable para hoy (los datos de Finnhub llegaron vacíos).",
+  "cambios": "Primer informe",
+  "a_favor": [
+    "Ingresos del trimestre de septiembre de 2026 por 114.500 millones de dólares, +12% interanual, con récord de iPhone en ese trimestre y Servicios en máximo histórico.",
+    "iPhone facturó 57.600 millones (+17,5%) y representó 50,3% de los ingresos totales; según la empresa, el iPhone Duo y el iPhone 18 Pro impulsan la demanda.",
+    "Servicios generó 31.600 millones con margen bruto de 76,0%, subiendo 40 puntos básicos secuenciales, y aportó 43,7% del margen bruto total con 27,6% de los ingresos.",
+    "Récords de Servicios en video, nube, pagos y publicidad, según la empresa.",
+    "Analistas: 2 Strong Buy, 25 Buy, 12 Hold y 4 Sell, según MarketBeat (30-nov-2026)."
+  ],
+  "en_contra": [
+    "Guía de diciembre: margen bruto de 45%-46%, por debajo del consenso de 46,3% citado por LSEG; el margen de 47,9% del último trimestre incluyó unos 1-2 puntos de reembolsos de aranceles.",
+    "Sin reembolsos, el margen de productos y el margen total habrían caído cerca de 1 punto secuencial por el costo de la memoria, según la empresa.",
+    "Crecimiento de Servicios moderado: 9,8% en el último trimestre y guía de 8%-9% para diciembre, con vientos en contra por licencias de terceros y divisas.",
+    "Demanda legal de OpenAI por secretos comerciales y presión a proveedores, además de una petición de multa de 80 millones de dólares en Chile.",
+    "Venta de acciones por parte del COO Sabih Khan (55.000 acciones, 25 y 27 de noviembre), según MarketBeat."
+  ],
+  "riesgos": [
+    "Costos de memoria (DRAM) y restricciones de suministro que podrían seguir comprimiendo el margen bruto por debajo de 46%.",
+    "Litigio con OpenAI y posible escrutinio regulatorio (Chile y reportes de investigaciones en EE. UU.) sobre la App Store y las relaciones con proveedores.",
+    "Desaceleración del crecimiento de Servicios si los ingresos por licencias de terceros o el tipo de cambio siguen restando.",
+    "Valoración exigente tras un año fuerte: el rendimiento reciente deja menos margen para decepciones, según MarketBeat."
+  ],
+  "proximos_eventos": [
+    {
+      "fecha": "2026-12-26",
+      "evento": "Cierre calculado del primer trimestre fiscal 2027 de Apple (último sábado de diciembre); el ingreso de resultados aún no fue confirmado por fuentes consultadas"
+    },
+    {
+      "fecha": "2026-12-01",
+      "evento": "Guía de la empresa para el trimestre de diciembre: ingresos +7%-10% interanual, Servicios +8%-9% y margen bruto 45%-46%"
+    }
+  ],
+  "noticias": [
+    {
+      "titulo": "OpenAI countersues Apple over alleged theft of trade secrets",
+      "fuente": "MarketBeat",
+      "url": "https://marketbeat.com/instant-alerts/price-apple-nasdaq-aapl-shares-down-13-should-you-sell-2026-11-30",
+      "fecha": "2026-11-30",
+      "impacto": "negativo",
+      "nota": "Un litigio con un actor clave de IA puede añadir costos legales y riesgo reputacional a la estrategia de hardware de Apple."
+    },
+    {
+      "titulo": "Apple Reports 4Q 2026 Results: $30.7B Profit on $114.5B Revenue",
+      "fuente": "MacRumors",
+      "url": "https://www.macrumors.com/2026/11/02/apple-4q-2026-earnings/",
+      "fecha": "2026-11-02",
+      "impacto": "neutral",
+      "nota": "Resultados récord en iPhone y Servicios, pero la guía de margen bruto de 45%-46% es el dato clave para el margen que sigue el inversor."
+    },
+    {
+      "titulo": "Apple (NASDAQ:AAPL) Stock: Insider Sabih Khan Sells 55,000 Shares",
+      "fuente": "MarketBeat",
+      "url": "https://www.marketbeat.com/instant-alerts/insider-apple-nasdaq-aapl-stock-insider-sabih-khan-sells-55000-shares-2026-11-30/",
+      "fecha": "2026-11-30",
+      "impacto": "neutral",
+      "nota": "La venta de un directivo es una señal menor, ya que la operación representa cerca de 5% de su participación según el reporte."
+    },
+    {
+      "titulo": "Apple Shares (AAPL) Slip After Signing Associated Press, CNN and BBC for Siri AI News Deals",
+      "fuente": "TipRanks",
+      "url": "https://www.tipranks.com/news/apple-shares-aapl-slip-after-signing-associated-press-and-cnn-alongside-bbc-for-siri-ai-news-deals",
+      "fecha": "2026-12-01",
+      "impacto": "neutral",
+      "nota": "Acuerdos con medios para ampliar Siri AI apoyan la estrategia de IA, aunque la acción cayó tras el anuncio."
+    }
+  ],
+  "metricas": {}
+}
