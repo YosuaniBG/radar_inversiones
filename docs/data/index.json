@@ -1,12 +1,12 @@
 {
-  "actualizado": "2026-12-01T03:25:17+00:00",
+  "actualizado": "2026-12-02T12:12:58+00:00",
   "empresas": [
     {
       "ticker": "NVDA",
-      "nombre": "NVIDIA Corporation (NASDAQ: NVDA)",
-      "sentimiento": "negativo",
-      "actualizado": "2026-12-01T03:02:54+00:00",
-      "resumen": "Las noticias de los últimos días están dominadas por el escrutinio regulatorio: Jensen Huang comparecerá ante comisiones del Congreso de EE. UU. por presuntas fallas en los controles de exportación de chips avanzados a China, y Nvidia endureció sus reglas de acceso a sus chips y creó un puesto de director de cumplimiento. Al mismo tiempo, la competencia de chips propios de Amazon, Microsoft y Google se intensifica, y la acción ha tenido caídas recientes frente a sus máximos. La demanda de chips de IA sigue descrita como sólida, pero Finnhub no devolvió precio, perfil ni métricas, por lo que no se pudo confirmar el precio actual; las fuentes también discrepan sobre la magnitud de la caída.",
+      "nombre": "NVIDIA Corporation",
+      "sentimiento": "neutral",
+      "actualizado": "2026-12-02T12:11:51+00:00",
+      "resumen": "Las acciones de Nvidia rebotaron con fuerza tras la reincorporación de Jensen Huang como CEO: el 1 de diciembre cerraron en 156,67 dólares (+2,70%), según Zhitong Finance, y la caída desde el máximo del 6 de octubre se redujo a unos 34% según AP. El escrutinio regulatorio sigue siendo el tema dominante: Huang declaró ante el Congreso el 1 de diciembre, en una sesión a puerta cerrada, y el Senado lo recibirá el jueves 3 de diciembre, mientras legisladores de ambos partidos piden limitar más el acceso de China a chips avanzados. En paralelo, la demanda de chips para IA sigue activa, con anuncios de productos y alianzas, pero la competencia de chips propios de hiperescalares y de proveedores chinos se intensifica. Finnhub no devolvió precio, por lo que el cierre citado procede de fuentes de noticias y no de Finnhub.",
       "precio": null,
       "cambio_pct": null,
       "moneda": "USD",
@@ -27,15 +27,16 @@
     },
     {
       "ticker": "MU",
-      "nombre": "Micron Technology, Inc. (MU)",
+      "nombre": "Micron Technology, Inc.",
       "sentimiento": "neutral",
-      "actualizado": "2026-12-01T03:25:17+00:00",
-      "resumen": "Finnhub no devolvió precio, perfil, métricas ni noticias, así que los datos provienen de fuentes web. El 30 de noviembre de 2026 la acción subía cerca de 7% a 692,83 USD, tras dos sesiones al alza y un rebote de 16,54% en cinco días, pero sigue alrededor de 46% por debajo de su máximo de 52 semanas de 1.255 USD. La semana previa fue dura: el 24 de noviembre cayó 10,97% al cierre (630,07 USD) tras un recorte de precio objetivo de BNP Paribas de más de la mitad, y el 25 de noviembre volvió a caer más de 10%. Los resultados fiscales récord y la próxima publicación de resultados el 17 de diciembre (fecha confirmada por varias fuentes, aunque otra fuente la estima el 23 de diciembre) concentran ahora la atención.",
-      "precio": 692.83,
-      "cambio_pct": null,
+      "actualizado": "2026-12-02T12:12:58+00:00",
+      "resumen": "La acción cerró el 1 de diciembre en 731,58 USD, con una subida de 5,96% impulsada por los comentarios del CEO en la conferencia de UBS, que anticipó oferta de memoria más ajustada en 2027 y 2028 y mencionó contratos con clientes que llegan hasta 2031. En la preapertura del 2 de diciembre el título cotizaba cerca de 707,37 USD (-3,31%), arrastrado por la presión sobre los semiconductores tras el escrutinio a NVIDIA. El precio sigue muy por debajo de su máximo de 52 semanas, y los resultados del 1T FY2027, previstos para el 17 de diciembre, son la siguiente prueba. El precio de 707,37 USD es una cifra de preapertura, no un cierre, y las fuentes no coinciden en el máximo de 52 semanas.",
+      "precio": 707.37,
+      "cambio_pct": 2.1,
       "moneda": "USD",
       "historial": [
-        692.83
+        692.83,
+        707.37
       ]
     }
   ]

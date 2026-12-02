@@ -1,12 +1,12 @@
 {
   "ticker": "MU",
-  "nombre": "Micron Technology, Inc. (MU)",
-  "sector": "Semiconductores: memoria DRAM/NAND y almacenamiento para centros de datos e IA",
-  "actualizado": "2026-12-01T03:25:17+00:00",
+  "nombre": "Micron Technology, Inc.",
+  "sector": "Semiconductores (memoria DRAM, HBM y NAND)",
+  "actualizado": "2026-12-02T12:12:58+00:00",
   "sentimiento": "neutral",
   "precio": {
-    "actual": 692.83,
-    "cambio_pct": null,
+    "actual": 707.37,
+    "cambio_pct": 2.1,
     "moneda": "USD",
     "fuente": "búsqueda web (aprox.)"
   },
@@ -14,76 +14,84 @@
     {
       "fecha": "2026-12-01",
       "cierre": 692.83
+    },
+    {
+      "fecha": "2026-12-02",
+      "cierre": 707.37
     }
   ],
-  "resumen": "Finnhub no devolvió precio, perfil, métricas ni noticias, así que los datos provienen de fuentes web. El 30 de noviembre de 2026 la acción subía cerca de 7% a 692,83 USD, tras dos sesiones al alza y un rebote de 16,54% en cinco días, pero sigue alrededor de 46% por debajo de su máximo de 52 semanas de 1.255 USD. La semana previa fue dura: el 24 de noviembre cayó 10,97% al cierre (630,07 USD) tras un recorte de precio objetivo de BNP Paribas de más de la mitad, y el 25 de noviembre volvió a caer más de 10%. Los resultados fiscales récord y la próxima publicación de resultados el 17 de diciembre (fecha confirmada por varias fuentes, aunque otra fuente la estima el 23 de diciembre) concentran ahora la atención.",
-  "cambios": "Primer informe",
+  "resumen": "La acción cerró el 1 de diciembre en 731,58 USD, con una subida de 5,96% impulsada por los comentarios del CEO en la conferencia de UBS, que anticipó oferta de memoria más ajustada en 2027 y 2028 y mencionó contratos con clientes que llegan hasta 2031. En la preapertura del 2 de diciembre el título cotizaba cerca de 707,37 USD (-3,31%), arrastrado por la presión sobre los semiconductores tras el escrutinio a NVIDIA. El precio sigue muy por debajo de su máximo de 52 semanas, y los resultados del 1T FY2027, previstos para el 17 de diciembre, son la siguiente prueba. El precio de 707,37 USD es una cifra de preapertura, no un cierre, y las fuentes no coinciden en el máximo de 52 semanas.",
+  "cambios": "Desde el informe anterior (30 de noviembre, 692,83 USD), la acción subió hasta un cierre de 731,58 USD el 1 de diciembre y luego retrocedió en preapertura el 2 de diciembre. Llegaron nuevas noticias: el CEO habló de contratos que se extienden hasta 2031, de una recompra de acciones que podría reanudarse el 9 de diciembre y de una caída de la acción en la mañana del 2 de diciembre ligada a NVIDIA. También aparecieron nuevos datos de consenso: Benzinga cita un BPA esperado de 38,24 USD (el informe anterior citaba 37,95 USD) y un precio objetivo medio de 1.622,38 USD. Además, el máximo de 52 semanas varía según la fuente (1.255 USD en un resumen y 1.213,56 USD en otro), y el múltiplo PER aparece como 9,3 en TradingView y como unas 3,7 veces beneficios futuros en Motley Fool.",
   "a_favor": [
-    "Ingresos del año fiscal 2026 de 133.190 millones de USD frente a 37.380 millones del año anterior, con utilidad neta GAAP de 84.970 millones (SEC, comunicado del 4T FY2026).",
-    "Ingresos del 4T FY2026 de 54.230 millones de USD, unos 7,5% por encima de lo estimado, con BPA ajustado de 33,42 USD frente a 31,16 esperado (Investing.com).",
-    "Según la llamada de resultados de septiembre, la compañía firmó 26 acuerdos estratégicos con clientes y su obligación de desempeño pendiente (RPO) ronda los 150.000 millones de USD (MarketBeat).",
-    "Múltiplo bajo: PER de 8,62 sobre BPA de últimos doce meses de 79,98 USD según Yahoo Finance, lo que algunos analistas citan como señal de descuento frente a la tesis de demanda de IA.",
-    "Una nota de KB Securities citada por Investing.com sostiene que el mercado es demasiado pesimista sobre la demanda a largo plazo de memoria para IA, y el rebote del 30 de noviembre se atribuyó en parte a ese argumento."
+    "El CEO dijo en la conferencia de UBS que espera que la oferta de memoria sea más ajustada en 2027 y 2028 que en 2026, y la acción subió 5,96% el 1 de diciembre.",
+    "Los contratos de suministro con clientes se extenderían hasta 2031 o más allá, según lo expuesto en la conferencia de UBS.",
+    "La compañía prevé mayor flujo de caja libre en el 1T FY2027 y podría reanudar recompras bajo una autorización de 35.000 millones de USD a partir del 9 de diciembre.",
+    "Los ingresos del año fiscal 2026 fueron de 133.190 millones de USD frente a 37.380 millones del año anterior, con utilidad neta GAAP de 84.970 millones (dato del informe anterior, citando el comunicado de la SEC).",
+    "Las exportaciones de semiconductores de Corea del Sur subieron 264,9% interanual en noviembre, hasta 62.980 millones de USD, lo que respalda la demanda de memoria HBM (Journal ARTA)."
   ],
   "en_contra": [
-    "BNP Paribas bajó a neutral y recortó su precio objetivo más de 50% el 24 de noviembre, alegando riesgos en centros de datos y reducción de volúmenes de memoria.",
-    "La acción se mantiene cerca de 46% por debajo de su máximo de 52 semanas de 1.255 USD, lo que refleja la preocupación del mercado por un posible exceso de oferta en memoria.",
-    "Caídas bruscas recientes: -10,97% el 24 de noviembre y más de -10% el 25 de noviembre, en medio de una venta masiva de acciones de IA.",
-    "Beta de 2,40 a 5 años, es decir, la acción tiende a amplificar los movimientos del mercado en ambas direcciones.",
-    "Las fuentes debaten si el ciclo de precios de la memoria está en su punto máximo; analistas advierten que los precios de DRAM podrían bajar, lo que afectaría márgenes récord."
+    "BNP Paribas bajó su recomendación a neutral y recortó su precio objetivo de 1.700 a 775 USD, citando riesgos en centros de datos y un posible exceso de oferta de memoria hasta 2028.",
+    "UBS recortó su precio objetivo de 1.625 a 1.100 USD el 25 de noviembre, aunque mantuvo la recomendación de compra.",
+    "La acción acumula una caída de 13,25% en un mes, y en la preapertura del 2 de diciembre cedía 3,31% hasta 707,37 USD.",
+    "Pese al rebote, el título sigue muy por debajo de su máximo de 52 semanas, lo que refleja la preocupación del mercado por la sostenibilidad del ciclo de precios de la memoria.",
+    "Beta de 2,40 a 5 años (dato del informe anterior): la acción tiende a amplificar los movimientos del mercado en ambas direcciones."
   ],
   "riesgos": [
-    "Reversión de precios de DRAM y HBM: si los precios bajan, los márgenes récord y los contratos de suministro podrían perder valor.",
-    "Resultados del 1T FY2027 (17 de diciembre o 23 de diciembre según la fuente): el consenso de BPA es de 37,95 USD y la reacción posterior a resultados anteriores fue fuertemente negativa.",
-    "Huelga sindical en Taiwán: la unión votó 99% a favor de autorizar una huelga, según un titular reportado por finabase.io.",
-    "Desaceleración de la construcción de centros de datos y dudas sobre la rentabilidad de la IA, que han golpeado al sector de semiconductores en noviembre."
+    "Reversión de precios de DRAM y HBM: TrendForce prevé que la escasez empiece a aliviarse en la segunda mitad de 2027 y que los precios de RAM bajen en 2028, lo que afectaría márgenes récord.",
+    "Resultados del 1T FY2027 (17 de diciembre según Benzinga y TradingView; otra fuente citada en el informe anterior los estima el 23 de diciembre): la reacción a resultados previos fue fuertemente negativa.",
+    "Escrutinio regulatorio y político sobre NVIDIA, que según Benzinga provocó una venta generalizada en semiconductores el 2 de diciembre y que pesa sobre proveedores de HBM como Micron.",
+    "Huelga sindical en Taiwán: la unión votó 99% a favor de autorizar una huelga, según un titular reportado por finabase.io (dato del informe anterior, sin verificar en esta búsqueda)."
   ],
   "proximos_eventos": [
     {
+      "fecha": "2026-12-09",
+      "evento": "Posible reanudación de recompras de acciones bajo la autorización de 35.000 millones de USD, según la síntesis de la conferencia de UBS (BigGo Finance)."
+    },
+    {
       "fecha": "2026-12-17",
-      "evento": "Resultados del 1T FY2027 después del cierre (confirmados por Earnings Whispers, Wall Street Horizon y Yahoo Finance; Investing.com y MarketBeat estiman el 23 de diciembre)"
+      "evento": "Publicación de resultados del 1T FY2027 (fecha indicada por Benzinga y TradingView; el informe anterior menciona que otra fuente la estima el 23 de diciembre)."
     }
   ],
   "noticias": [
     {
-      "titulo": "Micron stock price: MU surges 7% in Monday trading",
-      "fuente": "JournalArta",
-      "url": "https://journalarta.com/en/2026/12/01/micron-technology-shares-surge-7-in-monday-trading/",
-      "fecha": "2026-11-30",
-      "impacto": "positivo",
-      "nota": "La acción subió a 692,83 USD con una ganancia de 16,54% en cinco días, lo que sugiere un rebote tras la caída previa."
-    },
-    {
-      "titulo": "Micron downgraded to Neutral over data center risks, memory reductions: BNP",
-      "fuente": "Stockanalysis.com (noticias de MU)",
-      "url": "https://stockanalysis.com/stocks/mu/",
-      "fecha": "2026-11-24",
-      "impacto": "negativo",
-      "nota": "BNP Paribas rebajó la recomendación a neutral y recortó el precio objetivo más de la mitad, lo que pesó sobre la acción ese día."
-    },
-    {
-      "titulo": "Micron Technology declines 11% as AI stocks drop",
-      "fuente": "Seeking Alpha",
-      "url": "https://seekingalpha.com/symbol/MU",
-      "fecha": "2026-11-25",
-      "impacto": "negativo",
-      "nota": "La caída de más de 10% refleja el contagio de la venta de acciones de IA y el temor a un exceso de oferta de memoria."
-    },
-    {
-      "titulo": "Micron raises CEO Sanjay Mehrotra's security spending by more than 2,000%",
-      "fuente": "Seeking Alpha / News Corp",
-      "url": "https://seekingalpha.com/symbol/MU",
-      "fecha": "2026-11-25",
-      "impacto": "neutral",
-      "nota": "Un expediente de la SEC (DEF 14A del 24 de noviembre) muestra un fuerte aumento del presupuesto de seguridad del CEO, un tema de gobierno corporativo a vigilar sin impacto directo en el negocio."
-    },
-    {
-      "titulo": "Micron Technology (MU) Stock Price, News, Quote & History",
+      "titulo": "Micron Soars 6% as CEO Sees Memory Crunch Through 2028, Calls Memory a Strategic Asset",
       "fuente": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/MU/",
-      "fecha": "2026-11-30",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-soars-6-ceo-sees-203122193.html",
+      "fecha": "2026-12-01",
       "impacto": "positivo",
-      "nota": "Yahoo muestra un alza de 6,48% el 30 de noviembre por expectativas de demanda de IA y fija la fecha de resultados el 17 de diciembre como la próxima gran prueba."
+      "nota": "El CEO anticipó oferta de memoria más ajustada en 2027 y 2028, lo que sostuvo el rebote de la acción."
+    },
+    {
+      "titulo": "MU Stock $731.58: Micron Deals Run Past 2031, Buyback 9 Dec",
+      "fuente": "FinanceFeeds",
+      "url": "https://financefeeds.com/micron-mu-stock-731-wednesday-deals-past-2031-buyback-9-december-bull-778-bear-690/",
+      "fecha": "2026-12-01",
+      "impacto": "positivo",
+      "nota": "Confirma el cierre de 731,58 USD el 1 de diciembre y vincula el avance con contratos que llegan hasta 2031."
+    },
+    {
+      "titulo": "Why Is Micron Technology Stock Falling Wednesday?",
+      "fuente": "Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/63781490/why-is-micron-technology-stock-falling-wednesday-2",
+      "fecha": "2026-12-02",
+      "impacto": "negativo",
+      "nota": "La caída en preapertura hasta 707,37 USD refleja que el rebote es frágil ante el escrutinio a NVIDIA y la debilidad sectorial."
+    },
+    {
+      "titulo": "Micron (NASDAQ: MU) stock rises as AI memory demand strengthens growth outlook",
+      "fuente": "BeInsure",
+      "url": "https://beinsure.com/news/micron-stock-rises-as-ai-memory-demand-strengthens-growth-outlook/",
+      "fecha": "2026-12-01",
+      "impacto": "positivo",
+      "nota": "Recoge la subida de 2,06% en la sesión del martes y el consenso de analistas de 27 compras y 2 manten, dato útil para medir el sentimiento."
+    },
+    {
+      "titulo": "Micron Shares Climb as Wall Street Rethinks the Memory Shortage Timeline",
+      "fuente": "Ad-hoc-news",
+      "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/micron-shares-climb-as-wall-street-rethinks-the-memory-shortage-timeline/70569175",
+      "fecha": "2026-11-27",
+      "impacto": "neutral",
+      "nota": "Muestra la división entre UBS y BNP sobre cuánto durará la escasez de memoria, que es el eje del debate sobre el precio objetivo."
     }
   ],
   "metricas": {}
