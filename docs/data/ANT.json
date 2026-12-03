@@ -1,11 +1,11 @@
 {
   "ticker": "ANT",
-  "nombre": "Anthropic, PBC (Clase A, NASDAQ: ANT)",
-  "sector": "Tecnología / Software de aplicaciones (inteligencia artificial)",
-  "actualizado": "2026-12-01T03:20:51+00:00",
+  "nombre": "Anthropic, PBC (Nasdaq: ANT)",
+  "sector": "Inteligencia artificial (desarrollo de modelos de lenguaje y software empresarial, Claude)",
+  "actualizado": "2026-12-03T16:15:05+00:00",
   "sentimiento": "positivo",
   "precio": {
-    "actual": 106.45,
+    "actual": null,
     "cambio_pct": null,
     "moneda": "USD",
     "fuente": "búsqueda web (aprox.)"
@@ -16,74 +16,82 @@
       "cierre": 106.45
     }
   ],
-  "resumen": "Anthropic salió a bolsa el 19-20 de noviembre de 2026 a 83 USD por acción y cayó por debajo de ese precio el 25 de noviembre por ventas de insiders. Desde entonces se recuperó: según KuCoin subió 15,86% el lunes 30 de noviembre hasta 106,45 USD, aunque Yahoo Finance reporta una subida de 14,28% y otras fuentes citan cifras distintas, por lo que el dato de cierre no está confirmado. Finnhub no devolvió datos de mercado para este ticker, así que las cifras provienen de fuentes web. Los ingresos del tercer trimestre de 2026 fueron de 16,96 mil millones USD, pero la empresa registró pérdidas netas grandes y la valoración de mercado ronda 1,23 billones USD.",
-  "cambios": "Primer informe",
+  "resumen": "La acción se recuperó con fuerza desde su mínimo intradía de 73,85 USD del 25 de noviembre. El cierre del 1 de diciembre fue de 110,76 USD y en la preapertura del 3 de diciembre subía alrededor de 4,2% hasta 116,37 USD, según Yahoo Finance, lo que la pondría en máximos desde su salida a bolsa. El dato de cierre del 30 de noviembre (106,45 USD, +15,86%) ya aparece confirmado por varias fuentes, por lo que se resuelve la duda del informe anterior. Los riesgos principales siguen siendo el desbloqueo de hasta 303 millones de acciones el 15 de diciembre y las pérdidas netas muy grandes frente a una valoración de alrededor de 1,23 billones USD. Finnhub no devolvió datos de mercado, así que las cifras son de fuentes web y algunas difieren entre medios.",
+  "cambios": "Desde el informe del 1 de diciembre: (1) el cierre del 30 de noviembre de 106,45 USD (+15,86%) queda confirmado por Tokenpost y Yahoo Finance; (2) el 1 de diciembre cerró en 110,76 USD (+4,05%) y la acción superó el precio de salida de 83 USD; (3) MSCI incluyó a la compañía en su índice de gran capitalización desde el 1 de diciembre; (4) aparecieron nuevas coberturas con calificación de compra (Canaccord Genuity, Wedbush y William Blair, con objetivos de hasta 135 USD); (5) la incorporación al Nasdaq-100 con efecto el 21 de diciembre quedó confirmada como expectativa. No pude verificar los datos de BPA, pérdidas y calificación de HSBC del informe anterior con las fuentes de hoy; se mantienen tal como figuraban en ese informe.",
   "a_favor": [
-    "Ingresos del tercer trimestre de 2026 de 16,96 mil millones USD, según Yahoo Finance y TradingView.",
-    "El analista Dan Ives inició cobertura con calificación Outperform y precio objetivo de 120 USD, citando un crecimiento de ingresos desde 41 millones USD en 2023 hasta 17 mil millones USD en el tercer trimestre de 2026.",
-    "Analista Jeff Pu estima ingresos del cuarto trimestre de 2026 de 21,8 mil millones USD, en línea con el consenso, según Benzinga.",
-    "La acción superó el precio de salida a bolsa de 83 USD y, según reportes, alcanzó su mejor cierre post-IPO el 30 de noviembre.",
-    "Reportes de posibles acuerdos para un centro de datos en Corea del Sur y de una actualización de seguridad poscuántica fueron citados como catalizadores."
+    "Según el informe anterior, los ingresos del tercer trimestre de 2026 fueron de 16,96 mil millones USD (Yahoo Finance y TradingView); otra fuente del 2 de diciembre cita 17 mil millones USD.",
+    "Según Benzinga, citado en el informe anterior, el analista Jeff Pu estima ingresos del cuarto trimestre de 2026 de 21,8 mil millones USD, en línea con el consenso.",
+    "La acción recuperó el precio de salida de 83 USD: cerró el 1 de diciembre en 110,76 USD, y el 2 de diciembre reportaba una ganancia de 50% desde su mínimo intradía del 25 de noviembre (Citybiz).",
+    "Según Yahoo Finance, Canaccord Genuity, Wedbush y William Blair iniciaron con calificación de compra y objetivos de hasta 135 USD, y el informe anterior citaba a Dan Ives con objetivo de 120 USD.",
+    "Demanda pasiva prevista: JPMorgan estima unos 12.700 millones USD de compras por la inclusión en el Nasdaq-100 (según StockAnalysis) y la compañía ya entró en el índice MSCI de gran capitalización."
   ],
   "en_contra": [
-    "Según TradingView, el último BPA trimestral fue de 0,27 USD frente a una estimación de 1,45 USD, una sorpresa negativa de -81,72%.",
-    "Wallstreetzen reporta una pérdida neta de -23,29 mil millones USD en el tercer trimestre y de -120,9 mil mil millones USD en los últimos doce meses, lo que indica un negocio aún muy deficitario.",
-    "Las ventas de insiders impulsaron una caída por debajo del precio de salida a bolsa el 25 de noviembre.",
-    "HSBC inició cobertura con calificación Hold y precio objetivo de 90 USD, por debajo del precio de mercado reportado.",
-    "Según Stocktwits, el sentimiento de los inversores minoristas era bajista con alto volumen de mensajes."
+    "Según el informe anterior (TradingView), el último BPA trimestral fue de 0,27 USD frente a una estimación de 1,45 USD, una sorpresa negativa de -81,72%.",
+    "Según el informe anterior (Wallstreetzen), la pérdida neta fue de -23,29 mil millones USD en el tercer trimestre; el negocio sigue muy deficitario.",
+    "El director financiero vendió 830.000 acciones el 27 de noviembre (Investing.com), y según Motley Fool vendió unos 75 millones USD tras la salida a bolsa; las ventas de insiders impulsaron la caída bajo 83 USD del 24-25 de noviembre.",
+    "Según el informe anterior, HSBC inició con calificación Hold y precio objetivo de 90 USD, por debajo del precio de mercado actual.",
+    "Analistas de Yahoo Finance señalan que el consenso de precio objetivo implica solo alrededor de 19% de potencial, menos que la ganancia de una semana ya obtenida."
   ],
   "riesgos": [
-    "Desbloqueo de acciones: según el prospecto, los accionistas no fundadores pueden vender otro 35% de sus tenencias tras los resultados anuales de 2026, lo que añade presión de oferta.",
-    "Volatilidad y valoración: la acción ha tenido caídas fuertes desde el salto de 15% y la valoración de unos 1,23 billones USD contrasta con pérdidas netas muy grandes.",
-    "Ejecución operativa y costos: un retraso de al menos seis semanas en el entrenamiento del próximo modelo y los altos costos de infraestructura pueden afectar el crecimiento.",
-    "Regulación de IA: el CEO propuso pruebas, auditorías y límites de desarrollo más estrictos, lo que podría afectar el ritmo de lanzamiento y los costos."
+    "Desbloqueo del 15 de diciembre de 2026: hasta 303 millones de acciones (174 millones Clase A y 129 millones Clase N), equivalentes a cerca de 31% de las acciones vendidas en la oferta inicial.",
+    "Calendario de desbloqueos escalonados: según KuCoin, hasta el 2 de febrero de 2027 se liberan unas 1.630 millones de acciones, y Motley Fool indica que hasta 1.700 millones se vuelven vendibles tras los resultados anuales 2026, cuya fecha no está fijada.",
+    "Volatilidad y valoración: la acción cayó a 73,85 USD intradía el 25 de noviembre y el consenso implica poco potencial adicional frente a una valoración de alrededor de 1,23 billones USD con pérdidas netas grandes.",
+    "Ejecución y regulación: según el informe anterior, un retraso de al menos seis semanas en el entrenamiento del próximo modelo, los altos costos de infraestructura y una propuesta del CEO de límites más estrictos al desarrollo de IA podrían afectar crecimiento y costos."
   ],
   "proximos_eventos": [
     {
-      "fecha": "2027-02-24",
-      "evento": "Fecha estimada del primer reporte trimestral como empresa pública (cuarto trimestre y año completo 2026) según Investing.com; Yahoo Finance indica que la fecha aún no está confirmada."
+      "fecha": "2026-12-15",
+      "evento": "Desbloqueo de hasta 303 millones de acciones de accionistas preoperativos seleccionados"
+    },
+    {
+      "fecha": "2026-12-21",
+      "evento": "Entrada esperada en el Nasdaq-100 en la reconstitución anual y lanzamiento de futuros sobre ANT en CME"
+    },
+    {
+      "fecha": "2027-02-02",
+      "evento": "Próximo hito del calendario de desbloqueos (hasta 1.630 millones de acciones acumuladas)"
     }
   ],
   "noticias": [
     {
-      "titulo": "Anthropic Stock Surges as Analyst Predicts Post-IPO Upside",
-      "fuente": "KuCoin",
-      "url": "https://www.kucoin.com/news/flash/anthropic-stock-surges-as-analyst-predicts-post-ipo-upside",
+      "titulo": "Why is Anthropic stock climbing today?",
+      "fuente": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/why-is-anthropic-stock-climbing-today-93CH-5061968",
+      "fecha": "2026-12-02",
+      "impacto": "positivo",
+      "nota": "Explica la subida por nueva cobertura de analistas, la expectativa de inclusión en el Nasdaq-100 y el interés institucional, con la acción cerca de su máximo post-salida."
+    },
+    {
+      "titulo": "Anthropic's stock is having a moment, eyes fresh post-IPO high",
+      "fuente": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4679150-anthropics-stock-is-having-a-moment-eyes-fresh-post-ipo-high",
+      "fecha": "2026-12-03",
+      "impacto": "positivo",
+      "nota": "Reporta una subida de 3,9% en preapertura y una racha de cinco sesiones al alza hacia el máximo post-salida de 115,10 USD."
+    },
+    {
+      "titulo": "Anthropic stock eyes an all-time high",
+      "fuente": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-eyes-an-all-time-high-100233168.html",
+      "fecha": "2026-12-03",
+      "impacto": "positivo",
+      "nota": "Indica que la preapertura en 116,37 USD (+4,2%) la llevaría a su nivel más alto desde la salida a bolsa."
+    },
+    {
+      "titulo": "Anthropic Shares Rebound as Index Demand Meets December Unlock",
+      "fuente": "Tokenpost",
+      "url": "https://www.tokenpost.com/news/investing/66575",
       "fecha": "2026-12-01",
-      "impacto": "positivo",
-      "nota": "Dan Ives inició cobertura con Outperform y precio objetivo de 120 USD, lo que impulsó la acción casi 16% el lunes."
-    },
-    {
-      "titulo": "ANT Stock Tops $115 For First Time Since IPO Day",
-      "fuente": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/ant-stock-tops-115-first-173757798.html",
-      "fecha": "2026-11-30",
-      "impacto": "positivo",
-      "nota": "La acción superó 115 USD por primera vez desde el día del salto a bolsa, aunque el cierre citado por otras fuentes es menor, así que la cifra debe verificarse."
-    },
-    {
-      "titulo": "Anthropic Stock Jumps: What's Going On?",
-      "fuente": "Benzinga",
-      "url": "https://www.benzinga.com/trading-ideas/movers/26/11/63709242/anthropic-stock-jumps-whats-going-on",
-      "fecha": "2026-11-30",
-      "impacto": "positivo",
-      "nota": "Un analista proyecta ingresos del cuarto trimestre de 2026 de 21,8 mil millones USD, en línea con el consenso, lo que da a los alcistas una cifra concreta."
-    },
-    {
-      "titulo": "Anthropic delays training of its latest model for 6 weeks as part of safety push",
-      "fuente": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/quote/ANT/",
-      "fecha": "2026-11-30",
       "impacto": "neutral",
-      "nota": "La pausa de seis semanas en el entrenamiento puede retrasar ingresos futuros, aunque la empresa lo presenta como una medida de seguridad."
+      "nota": "Confirma el cierre de 106,45 USD del 30 de noviembre y contrapone la demanda por inclusión en el Nasdaq-100 con la oferta del desbloqueo de diciembre."
     },
     {
-      "titulo": "Anthropic Stock (ANT) Plunges Below $83 IPO Price as Insider Sales Keep Crashing the Stock",
-      "fuente": "CNN Markets / TipRanks",
-      "url": "https://www.cnn.com/markets/stocks/ANT",
-      "fecha": "2026-11-25",
+      "titulo": "Anthropic's first major lock-up expiration arrives December 15",
+      "fuente": "Cryptobriefing",
+      "url": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/",
+      "fecha": "2026-11-27",
       "impacto": "negativo",
-      "nota": "La acción cayó por debajo de su precio de salida a bolsa por ventas de insiders, lo que muestra la sensibilidad del título a la oferta de acciones."
+      "nota": "Detalla que el desbloqueo del 15 de diciembre equivale a cerca de 31% de las acciones vendidas en la oferta inicial."
     }
   ],
   "metricas": {}

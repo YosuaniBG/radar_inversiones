@@ -1,24 +1,26 @@
 {
-  "actualizado": "2026-12-02T12:12:58+00:00",
+  "actualizado": "2026-12-03T16:15:48+00:00",
   "empresas": [
     {
       "ticker": "NVDA",
       "nombre": "NVIDIA Corporation",
-      "sentimiento": "neutral",
-      "actualizado": "2026-12-02T12:11:51+00:00",
-      "resumen": "Las acciones de Nvidia rebotaron con fuerza tras la reincorporación de Jensen Huang como CEO: el 1 de diciembre cerraron en 156,67 dólares (+2,70%), según Zhitong Finance, y la caída desde el máximo del 6 de octubre se redujo a unos 34% según AP. El escrutinio regulatorio sigue siendo el tema dominante: Huang declaró ante el Congreso el 1 de diciembre, en una sesión a puerta cerrada, y el Senado lo recibirá el jueves 3 de diciembre, mientras legisladores de ambos partidos piden limitar más el acceso de China a chips avanzados. En paralelo, la demanda de chips para IA sigue activa, con anuncios de productos y alianzas, pero la competencia de chips propios de hiperescalares y de proveedores chinos se intensifica. Finnhub no devolvió precio, por lo que el cierre citado procede de fuentes de noticias y no de Finnhub.",
-      "precio": null,
+      "sentimiento": "negativo",
+      "actualizado": "2026-12-03T16:14:34+00:00",
+      "resumen": "Las acciones de Nvidia cotizan a la baja el 3 de diciembre: cayeron 3,2% el 2 de diciembre según Trefis y rondaban los 146,75 dólares (-3,27%) al inicio de la comparecencia pública de Jensen Huang ante el Senado, según Finexus; ese precio es intradía y no procede de Finnhub. El Comité Bancario del Senado interroga hoy a Huang en sesión pública, después de una sesión a puerta cerrada en la Cámara de Representantes y de citaciones del Departamento de Justicia por posible desvío de chips a China. Los analistas consultados ven el tema regulatorio como el factor dominante, mientras la demanda de chips para IA sigue siendo un soporte de fondo sin cambios claros en las noticias de hoy.",
+      "precio": 146.75,
       "cambio_pct": null,
       "moneda": "USD",
-      "historial": []
+      "historial": [
+        146.75
+      ]
     },
     {
       "ticker": "ANT",
-      "nombre": "Anthropic, PBC (Clase A, NASDAQ: ANT)",
+      "nombre": "Anthropic, PBC (Nasdaq: ANT)",
       "sentimiento": "positivo",
-      "actualizado": "2026-12-01T03:20:51+00:00",
-      "resumen": "Anthropic salió a bolsa el 19-20 de noviembre de 2026 a 83 USD por acción y cayó por debajo de ese precio el 25 de noviembre por ventas de insiders. Desde entonces se recuperó: según KuCoin subió 15,86% el lunes 30 de noviembre hasta 106,45 USD, aunque Yahoo Finance reporta una subida de 14,28% y otras fuentes citan cifras distintas, por lo que el dato de cierre no está confirmado. Finnhub no devolvió datos de mercado para este ticker, así que las cifras provienen de fuentes web. Los ingresos del tercer trimestre de 2026 fueron de 16,96 mil millones USD, pero la empresa registró pérdidas netas grandes y la valoración de mercado ronda 1,23 billones USD.",
-      "precio": 106.45,
+      "actualizado": "2026-12-03T16:15:05+00:00",
+      "resumen": "La acción se recuperó con fuerza desde su mínimo intradía de 73,85 USD del 25 de noviembre. El cierre del 1 de diciembre fue de 110,76 USD y en la preapertura del 3 de diciembre subía alrededor de 4,2% hasta 116,37 USD, según Yahoo Finance, lo que la pondría en máximos desde su salida a bolsa. El dato de cierre del 30 de noviembre (106,45 USD, +15,86%) ya aparece confirmado por varias fuentes, por lo que se resuelve la duda del informe anterior. Los riesgos principales siguen siendo el desbloqueo de hasta 303 millones de acciones el 15 de diciembre y las pérdidas netas muy grandes frente a una valoración de alrededor de 1,23 billones USD. Finnhub no devolvió datos de mercado, así que las cifras son de fuentes web y algunas difieren entre medios.",
+      "precio": null,
       "cambio_pct": null,
       "moneda": "USD",
       "historial": [

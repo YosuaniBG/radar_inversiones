@@ -1,96 +1,97 @@
 {
   "ticker": "NVDA",
   "nombre": "NVIDIA Corporation",
-  "sector": "Semiconductores: GPUs y aceleradores de IA para centros de datos",
-  "actualizado": "2026-12-02T12:11:51+00:00",
-  "sentimiento": "neutral",
+  "sector": "Semiconductores (chips para centros de datos e inteligencia artificial)",
+  "actualizado": "2026-12-03T16:14:34+00:00",
+  "sentimiento": "negativo",
   "precio": {
-    "actual": null,
+    "actual": 146.75,
     "cambio_pct": null,
     "moneda": "USD",
     "fuente": "búsqueda web (aprox.)"
   },
-  "historial": [],
-  "resumen": "Las acciones de Nvidia rebotaron con fuerza tras la reincorporación de Jensen Huang como CEO: el 1 de diciembre cerraron en 156,67 dólares (+2,70%), según Zhitong Finance, y la caída desde el máximo del 6 de octubre se redujo a unos 34% según AP. El escrutinio regulatorio sigue siendo el tema dominante: Huang declaró ante el Congreso el 1 de diciembre, en una sesión a puerta cerrada, y el Senado lo recibirá el jueves 3 de diciembre, mientras legisladores de ambos partidos piden limitar más el acceso de China a chips avanzados. En paralelo, la demanda de chips para IA sigue activa, con anuncios de productos y alianzas, pero la competencia de chips propios de hiperescalares y de proveedores chinos se intensifica. Finnhub no devolvió precio, por lo que el cierre citado procede de fuentes de noticias y no de Finnhub.",
-  "cambios": "Desde el informe anterior (1 de diciembre) el sentimiento pasa de negativo a neutral porque el rebote bursátil compensa parcialmente el escrutinio. Se confirma la magnitud de la caída: AP la sitúa en torno a 34% desde el máximo, no en 40% como describió TechBuzz ni en la cifra de 12 meses de Benzinga. Se añaden tres hechos nuevos: la Casa Blanca evalúa tomar una participación en Nvidia (sin conversaciones formales), Nvidia exigirá a ciertos proveedores de nube fuera de EE. UU. usar su tecnología antirrastreo de chips, y Reuters documenta un proyecto de ley bipartidista para endurecer los controles. También aparece el alianza con Cerebras y el lanzamiento de los modelos Nemotron 4.",
+  "historial": [
+    {
+      "fecha": "2026-12-03",
+      "cierre": 146.75
+    }
+  ],
+  "resumen": "Las acciones de Nvidia cotizan a la baja el 3 de diciembre: cayeron 3,2% el 2 de diciembre según Trefis y rondaban los 146,75 dólares (-3,27%) al inicio de la comparecencia pública de Jensen Huang ante el Senado, según Finexus; ese precio es intradía y no procede de Finnhub. El Comité Bancario del Senado interroga hoy a Huang en sesión pública, después de una sesión a puerta cerrada en la Cámara de Representantes y de citaciones del Departamento de Justicia por posible desvío de chips a China. Los analistas consultados ven el tema regulatorio como el factor dominante, mientras la demanda de chips para IA sigue siendo un soporte de fondo sin cambios claros en las noticias de hoy.",
+  "cambios": "Respecto al informe del 2 de diciembre, la acción pasó de rebotar (156,67 dólares el 1 de diciembre) a retroceder dos sesiones seguidas. El frente regulatorio se intensificó: la comparecencia pasó de ser a puerta cerrada a pública, y Huang admitió según un resumen de la Cámara de Representantes que algunos chips llegaron a China pese a sus declaraciones previas. Investing.com recoge que Huang sostuvo bajo juramento que Nvidia no vendió chips restringidos a clientes que creyera que los desviarían, lo que matiza el reconocimiento. Mientras tanto, Trefis indica que la caída de Nvidia del 2 de diciembre supuso una pérdida de unos 119.000 millones de dólares en valor de mercado.",
   "a_favor": [
-    "La acción subió 3,4% el 1 de diciembre según AP, siendo el mayor impulsor del S&P 500, y recuperó parte de la caída desde su récord de octubre.",
-    "Nvidia afirma que ya fabrica más de 1.000 racks mensuales de su plataforma Rubin, según un resumen de la presentación en Washington publicado por Moomoo.",
-    "Nvidia anunció una alianza con Cerebras para acelerar la inferencia agéntica y lanzó la familia de modelos abiertos Nemotron 4, según Schwab.",
-    "Las estimaciones de cuota en chips de IA son altas: Wellstrack habla de cerca de 78% en gama alta y Motley Fool de unos 90% del mercado de GPU para centros de datos; las cifras difieren según la metodología.",
-    "Nvidia anunció un director de cumplimiento normativo y tecnología antirrastreo obligatoria para ciertos proveedores de nube, lo que puede reducir riesgo regulatorio futuro según el informe previo y Reuters."
+    "Trefis recomienda mantener la posición hasta conocer las condiciones de un eventual acuerdo con el Gobierno, y no vender por la reacción a la audiencia; en sus datos, la acción se movió como máximo 4,5% en días de comparecencia pública previos.",
+    "Huang anunció en la audiencia que Nvidia reforzará los controles contra el contrabando de chips hacia China, lo que puede reducir el riesgo regulatorio a medio plazo.",
+    "Según el informe previo, Nvidia afirma que ya fabrica más de 1.000 racks mensuales de su plataforma Rubin y anunció una alianza con Cerebras para inferencia agéntica.",
+    "Las estimaciones de cuota en chips de IA siguen siendo altas (entre 78% y 90% según distintas fuentes citadas en el informe previo), aunque varían según la metodología.",
+    "Según Investing.com, un analista de Lynx Equity Strategies consideró manejable la sesión a puerta cerrada, al no haber indicios de remisión penal."
   ],
   "en_contra": [
-    "Huang será interrogado por el Senado el jueves 3 de diciembre; el presidente del comité de la Cámara de Representantes lo acusó de 'ceguera voluntaria' en seguridad nacional, según Investing.com, y la acción cayó alrededor de 2,5% en la preapertura del miércoles según Benzinga.",
-    "Según Reuters, Tencent, Alibaba y ByteDance están desplazando parte de sus presupuestos de 2027 para Nvidia hacia chips domésticos, lo que erosiona la demanda china potencial.",
-    "El director ejecutivo de AWS anunció que el chip de Amazon que competirá con Nvidia llegará en 2027, según Yahoo Finance.",
-    "Shipping records citados por TradingView indican que más de 800 millones de dólares en chips de Nvidia llegaron a Megaspeed en los ocho meses posteriores a que Nvidia le prohibiera hacer negocios con esa empresa.",
-    "Reuters, citado por Finexus, señala que las restricciones de exportación bloquean de facto las ventas de los aceleradores más avanzados a clientes chinos, un mercado de unos 70.000 millones de dólares a precios de lista; es demanda potencial, no pedidos firmes."
+    "La acción acumula una caída de casi 30% en un mes según 24/7 Wall St y Yahoo Finance, y cotiza muy por debajo de su máximo de 52 semanas de 243,37 dólares según Investing.com.",
+    "Las citaciones del Departamento de Justicia y la investigación sobre posible desvío de chips siguen abiertas, según Yahoo Finance.",
+    "Según Investing.com, legisladores de ambos partidos (Meeks, Moolenaar y Warren, entre otros) critican a Nvidia, y Deutsche Bank advierte de que el Congreso podría aprobar nuevas restricciones a la exportación de chips.",
+    "Según el informe previo, Tencent, Alibaba y ByteDance desplazan parte de su gasto de 2027 hacia chips domésticos, y el chip de Amazon que competirá con Nvidia llegará en 2027.",
+    "Según Cathie Wood (ARK), su fondo redujo la posición en Nvidia, y Goldman Sachs advirtió de la incertidumbre tras el regreso de Huang, según Yahoo Finance y Investing.com."
   ],
   "riesgos": [
-    "Resultado de las comparecencias de Jensen Huang ante el Congreso (jueves 3 de diciembre en el Senado) y posibles nuevas sanciones o restricciones de exportación, incluido el proyecto de ley para rastrear chips de IA.",
-    "Investigaciones abiertas sobre posible desvío de chips a China a través de intermediarios como Megaspeed, incluida una investigación del Departamento de Justicia y una revisión contable de la SEC según reportes de prensa.",
+    "Resultado de la comparecencia pública de Huang en el Senado y posibles nuevas restricciones a la exportación o proyectos de ley para rastrear chips de IA.",
+    "Evolución de la investigación del Departamento de Justicia y de la revisión de la SEC sobre intermediarios como Megaspeed, según reportes de prensa.",
     "Avance de los chips propios de hiperescalares (Amazon, Google, Microsoft) y de proveedores chinos, con riesgo de pérdida de cuota o de poder de fijación de precios.",
-    "Ciclo de gasto en IA: si los precios de alquiler de chips de IA siguen cayendo, como advirtió Michael Burry según Yahoo Finance, la demanda podría moderarse."
+    "Ciclo de gasto en IA: si los precios de alquiler de chips de IA siguen bajando, como advirtió Michael Burry según Yahoo Finance, la demanda podría moderarse."
   ],
   "proximos_eventos": [
     {
-      "fecha": "2026-12-02",
-      "evento": "Entrevista del asesor jurídico general de Nvidia con comisiones del Congreso, según Investing.com."
-    },
-    {
       "fecha": "2026-12-03",
-      "evento": "Comparecencia de Jensen Huang ante el Comité Bancario del Senado de EE. UU., según Investing.com."
+      "evento": "Comparecencia pública de Jensen Huang ante el Comité Bancario del Senado de EE.UU. (10:00 ET)"
     }
   ],
   "noticias": [
     {
-      "titulo": "Why Is NVIDIA Stock Falling Wednesday?",
-      "fuente": "Benzinga",
-      "url": "https://www.benzinga.com/markets/tech/26/12/63781065/why-is-nvidia-stock-falling-wednesday",
+      "titulo": "Nvidia falls 3% as focus turns to Huang's public Senate Banking Committee hearing",
+      "fuente": "Investing.com",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-fall-premarket-as-lawmakers-accuse-huang-of-willful-blindness-5061086",
       "fecha": "2026-12-02",
       "impacto": "negativo",
-      "nota": "La acción cotiza a la baja en preapertura (unos 152,80 dólares, -2,47%) por el escrutinio del Congreso sobre exportaciones de chips a China."
+      "nota": "La acción cerró el miércoles con una caída de 3% tras las críticas de legisladores a Huang tras su sesión de casi 12 horas a puerta cerrada."
     },
     {
-      "titulo": "Explainer: Nvidia faces new congressional push to curb China's access to AI chips",
-      "fuente": "Reuters (vía Investing.com)",
-      "url": "https://investing.com/news/stock-market-news/explainernvidia-faces-new-congressional-push-to-curb-chinas-access-to-ai-chips-5060215",
-      "fecha": "2026-12-01",
-      "impacto": "negativo",
-      "nota": "Legisladores de ambos partidos piden restricciones más estrictas al acceso chino a chips avanzados, lo que puede limitar la demanda china futura."
-    },
-    {
-      "titulo": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off",
-      "fuente": "Associated Press (vía Washington Times)",
-      "url": "https://washingtontimes.com/news/2026/dec/1/nvidia-ai-stocks-rising-help-wall-street-recover-sell",
-      "fecha": "2026-12-01",
-      "impacto": "positivo",
-      "nota": "La acción subió 3,4% y se recuperó parte de su caída; AP sitúa la caída desde el máximo en torno a 34%."
-    },
-    {
-      "titulo": "Nvidia Rises 4% Despite Michael Burry's Warning on Falling AI Chip Rental Prices",
-      "fuente": "24/7 Wall St. (vía Yahoo Finance)",
-      "url": "https://finance.yahoo.com/quote/NVDA/news/",
-      "fecha": "2026-12-01",
+      "titulo": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
+      "fuente": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+      "fecha": "2026-12-03",
       "impacto": "neutral",
-      "nota": "La advertencia sobre precios de alquiler de chips de IA es el principal riesgo de ciclo de demanda, aunque el mercado la ignoró en la sesión."
+      "nota": "Las acciones se mantenían casi planas durante la declaración, aunque la caída previa a la apertura era de alrededor de 3%."
     },
     {
-      "titulo": "Nvidia Rises as Chip Giant Teams Up With Rival Cerebras and Takes AI Into Space",
-      "fuente": "TradingView (NVDA news)",
-      "url": "https://www.tradingview.com/symbols/NASDAQ-NVDA/news/",
-      "fecha": "2026-12-02",
-      "impacto": "positivo",
-      "nota": "Nvidia afirma que los controles de exportación no frenarán sus planes de crecimiento y no ve señales de pico en el gasto en IA."
+      "titulo": "Nvidia Plunges as CEO Jensen Huang Faces Senate Over China Export Scandal",
+      "fuente": "Finexus",
+      "url": "https://api.finexus.net/api/news/earnings/132389/html",
+      "fecha": "2026-12-03",
+      "impacto": "negativo",
+      "nota": "Reporta una caída intradía de 3,27% hasta 146,75 dólares al inicio de la audiencia pública, que es la referencia de precio de hoy."
     },
     {
-      "titulo": "Nvidia (NVDA.US) Sounds the 'Rhapsody of AI Commercialization' at Washington GTC",
-      "fuente": "Moomoo (vía Zhitong Finance)",
-      "url": "https://www.moomoo.com/news/post/1006402473/nvidia-nvdaus-sounds-the-rhapsody-of-ai-commercialization-at-washington?level=0&global_content=%7B%22promote_content%22%3A%22mm%3A1006402473%22%7D",
-      "fecha": "2026-12-01",
-      "impacto": "positivo",
-      "nota": "Recoge el cierre de 156,67 dólares el 1 de diciembre y el dato de más de 1.000 racks Rubin al mes, señal de demanda de IA."
+      "titulo": "Nvidia Drops 3% Before Huang's Senate Hearing. Sell Now?",
+      "fuente": "Trefis",
+      "url": "https://www.trefis.com/stock/nvda/articles/630522/nvidia-drops-3-before-huang-s-senate-hearing-sell-now/2026-12-03",
+      "fecha": "2026-12-03",
+      "impacto": "neutral",
+      "nota": "Cuantifica en unos 119.000 millones de dólares la pérdida de valor de Nvidia el 2 de diciembre y sugiere esperar a conocer las condiciones de cualquier participación pública."
+    },
+    {
+      "titulo": "Nvidia Stock Slides as Jensen Huang Faces Senators Under Oath Over China Chip Scandal and Megaspeed Ties",
+      "fuente": "International Business Times (IBTimes Australia)",
+      "url": "https://www.ibtimes.com.au/nvidia-jensen-huang-testifies-export-controls-1879752",
+      "fecha": "2026-12-03",
+      "impacto": "negativo",
+      "nota": "Huang negó bajo juramento haber vendido chips restringidos a clientes que supiera que los desviarían, y la acción sigue bajo presión tras una caída mensual pronunciada."
+    },
+    {
+      "titulo": "EN VIVO: Jensen Huang responde preguntas ante el Senado de Estados Unidos para explicar la relación entre Nvidia y China",
+      "fuente": "Infobae",
+      "url": "https://infobae.com/estados-unidos/2026/12/03/la-audiencia-publica-de-jensen-huang-en-el-senado-de-estados-unidos-en-vivo-hoy-3-de-diciembre",
+      "fecha": "2026-12-03",
+      "impacto": "neutral",
+      "nota": "Huang prometió reforzar los controles contra el contrabando de chips hacia China, mientras el senador Rubio dijo que Nvidia colaborará con la investigación."
     }
   ],
   "metricas": {}
