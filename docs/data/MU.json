@@ -1,12 +1,12 @@
 {
   "ticker": "MU",
-  "nombre": "Micron Technology, Inc.",
-  "sector": "Semiconductores (memoria DRAM, HBM y NAND)",
-  "actualizado": "2026-12-02T12:12:58+00:00",
+  "nombre": "Micron Technology, Inc. (NASDAQ: MU)",
+  "sector": "Semiconductores (memoria DRAM, NAND y HBM)",
+  "actualizado": "2026-12-04T21:48:59+00:00",
   "sentimiento": "neutral",
   "precio": {
-    "actual": 707.37,
-    "cambio_pct": 2.1,
+    "actual": 727.32,
+    "cambio_pct": 2.82,
     "moneda": "USD",
     "fuente": "búsqueda web (aprox.)"
   },
@@ -18,80 +18,88 @@
     {
       "fecha": "2026-12-02",
       "cierre": 707.37
+    },
+    {
+      "fecha": "2026-12-04",
+      "cierre": 727.32
     }
   ],
-  "resumen": "La acción cerró el 1 de diciembre en 731,58 USD, con una subida de 5,96% impulsada por los comentarios del CEO en la conferencia de UBS, que anticipó oferta de memoria más ajustada en 2027 y 2028 y mencionó contratos con clientes que llegan hasta 2031. En la preapertura del 2 de diciembre el título cotizaba cerca de 707,37 USD (-3,31%), arrastrado por la presión sobre los semiconductores tras el escrutinio a NVIDIA. El precio sigue muy por debajo de su máximo de 52 semanas, y los resultados del 1T FY2027, previstos para el 17 de diciembre, son la siguiente prueba. El precio de 707,37 USD es una cifra de preapertura, no un cierre, y las fuentes no coinciden en el máximo de 52 semanas.",
-  "cambios": "Desde el informe anterior (30 de noviembre, 692,83 USD), la acción subió hasta un cierre de 731,58 USD el 1 de diciembre y luego retrocedió en preapertura el 2 de diciembre. Llegaron nuevas noticias: el CEO habló de contratos que se extienden hasta 2031, de una recompra de acciones que podría reanudarse el 9 de diciembre y de una caída de la acción en la mañana del 2 de diciembre ligada a NVIDIA. También aparecieron nuevos datos de consenso: Benzinga cita un BPA esperado de 38,24 USD (el informe anterior citaba 37,95 USD) y un precio objetivo medio de 1.622,38 USD. Además, el máximo de 52 semanas varía según la fuente (1.255 USD en un resumen y 1.213,56 USD en otro), y el múltiplo PER aparece como 9,3 en TradingView y como unas 3,7 veces beneficios futuros en Motley Fool.",
+  "resumen": "Micron cerró el 3 de diciembre en 761,10 USD (+5,78%), impulsada por la mejora a compra de Goldman Sachs y por un rally generalizado de chips, aunque la firma recortó su precio objetivo de 1.250 a 1.100 USD. En la preapertura del 4 de diciembre la acción cedía entre 4,4% y 4,8% (unos 724 a 727 USD), presionada por un informe de que OpenAI va por debajo de sus metas de ingresos, el escrutinio del Congreso a NVIDIA y toma de beneficios. Los resultados del 1T FY2027 se publicarán el 17 de diciembre después del cierre, con una guía de ingresos de 61.500 millones de USD. El título sigue entre 37% y 39% por debajo de su cierre récord de 1.213,56 USD del 25 de junio, según distintas fuentes.",
+  "cambios": "Desde el informe del 2 de diciembre, el precio pasó de una preapertura de 707,37 USD a un cierre de 761,10 USD el 3 de diciembre, y después cedió en la preapertura del 4 de diciembre. Apareció la mejora de Goldman Sachs a compra con precio objetivo de 1.100 USD, que no estaba en el informe anterior. La fecha del 1T FY2027 se confirma en 17 de diciembre (la fuente del 23 de diciembre que citaba el informe anterior no coincide con el comunicado de la empresa). Finnhub no devolvió precio, perfil, métricas, próximos reportes ni noticias, así que los datos provienen de búsqueda web. No pude reverificar en esta búsqueda las recomendaciones de BNP Paribas y UBS, el plan de recompras, la huelga en Taiwán ni el dato de contratos hasta 2031; quedan como afirmaciones del informe anterior.",
   "a_favor": [
-    "El CEO dijo en la conferencia de UBS que espera que la oferta de memoria sea más ajustada en 2027 y 2028 que en 2026, y la acción subió 5,96% el 1 de diciembre.",
-    "Los contratos de suministro con clientes se extenderían hasta 2031 o más allá, según lo expuesto en la conferencia de UBS.",
-    "La compañía prevé mayor flujo de caja libre en el 1T FY2027 y podría reanudar recompras bajo una autorización de 35.000 millones de USD a partir del 9 de diciembre.",
-    "Los ingresos del año fiscal 2026 fueron de 133.190 millones de USD frente a 37.380 millones del año anterior, con utilidad neta GAAP de 84.970 millones (dato del informe anterior, citando el comunicado de la SEC).",
-    "Las exportaciones de semiconductores de Corea del Sur subieron 264,9% interanual en noviembre, hasta 62.980 millones de USD, lo que respalda la demanda de memoria HBM (Journal ARTA)."
+    "Goldman Sachs elevó su calificación de neutral a compra el 3 de diciembre y fijó un precio objetivo de 1.100 USD, que implica cerca de 53% de potencial frente al cierre del 2 de diciembre.",
+    "La guía para el 1T FY2027 es de unos 61.500 millones de USD en ingresos (rango de 60.000 a 63.000 millones) y un BPA no GAAP de 38,15 USD, según el comunicado del cuarto trimestre fiscal.",
+    "El año fiscal 2026 cerró con ingresos récord de 133.200 millones de USD, un aumento de 256% interanual, según la declaración de poder ante la SEC.",
+    "Los compromisos contractuales con clientes (obligaciones de desempeño restantes) rondaban 134.000 millones de USD al cierre del año fiscal 2026, con cerca de un cuarto a cobrarse en los primeros 12 meses, según un análisis de The Motley Fool.",
+    "El 3 de diciembre el sector de chips subió en conjunto (AMD, Marvell y SK Hynix también avanzaron), lo que mostró que la presión de la semana no es exclusiva de Micron."
   ],
   "en_contra": [
-    "BNP Paribas bajó su recomendación a neutral y recortó su precio objetivo de 1.700 a 775 USD, citando riesgos en centros de datos y un posible exceso de oferta de memoria hasta 2028.",
-    "UBS recortó su precio objetivo de 1.625 a 1.100 USD el 25 de noviembre, aunque mantuvo la recomendación de compra.",
-    "La acción acumula una caída de 13,25% en un mes, y en la preapertura del 2 de diciembre cedía 3,31% hasta 707,37 USD.",
-    "Pese al rebote, el título sigue muy por debajo de su máximo de 52 semanas, lo que refleja la preocupación del mercado por la sostenibilidad del ciclo de precios de la memoria.",
-    "Beta de 2,40 a 5 años (dato del informe anterior): la acción tiende a amplificar los movimientos del mercado en ambas direcciones."
+    "En la preapertura del 4 de diciembre la acción cayó entre 4,4% y 4,8%, hasta unos 724 a 727 USD, por el informe sobre OpenAI, el escrutinio a NVIDIA y la toma de beneficios.",
+    "Goldman Sachs recortó su precio objetivo de 1.250 a 1.100 USD incluso al mejorar la recomendación.",
+    "Según The Motley Fool, los aumentos de precio de DRAM bajaron de un rango de los 60% bajos a los 10% altos en un solo trimestre, lo que señala desaceleración del ciclo de precios.",
+    "El precio está por debajo de sus medias móviles de 50 y 200 días (unos 862 y 784 USD, según Benzinga), y por encima de la de 20 días (unos 705 USD), lo que indica una tendencia técnica aún debilitada.",
+    "Según el informe anterior, BNP Paribas bajó su recomendación a neutral y recortó su precio objetivo a 775 USD; no pude verificarlo en esta búsqueda."
   ],
   "riesgos": [
-    "Reversión de precios de DRAM y HBM: TrendForce prevé que la escasez empiece a aliviarse en la segunda mitad de 2027 y que los precios de RAM bajen en 2028, lo que afectaría márgenes récord.",
-    "Resultados del 1T FY2027 (17 de diciembre según Benzinga y TradingView; otra fuente citada en el informe anterior los estima el 23 de diciembre): la reacción a resultados previos fue fuertemente negativa.",
-    "Escrutinio regulatorio y político sobre NVIDIA, que según Benzinga provocó una venta generalizada en semiconductores el 2 de diciembre y que pesa sobre proveedores de HBM como Micron.",
-    "Huelga sindical en Taiwán: la unión votó 99% a favor de autorizar una huelga, según un titular reportado por finabase.io (dato del informe anterior, sin verificar en esta búsqueda)."
+    "Desaceleración o reversión de precios de DRAM y HBM: el aumento de precios se está reduciendo y un exceso de oferta en 2027-2028 afectaría los márgenes récord.",
+    "Resultados del 1T FY2027 el 17 de diciembre: el consenso espera un BPA cercano a 38,2 a 38,3 USD e ingresos cercanos a 61.800 millones de USD; el listón es alto y la reacción previa fue negativa según el informe anterior.",
+    "Dudas sobre el gasto en infraestructura de IA: el escrutinio del Congreso a NVIDIA y el informe sobre los ingresos de OpenAI pesan sobre los proveedores de memoria.",
+    "Nueva oferta en el mercado de memoria: Kioxia presentó una solicitud para cotizar en Estados Unidos, aunque no se ha fijado plazo ni precio."
   ],
   "proximos_eventos": [
     {
-      "fecha": "2026-12-09",
-      "evento": "Posible reanudación de recompras de acciones bajo la autorización de 35.000 millones de USD, según la síntesis de la conferencia de UBS (BigGo Finance)."
-    },
-    {
       "fecha": "2026-12-17",
-      "evento": "Publicación de resultados del 1T FY2027 (fecha indicada por Benzinga y TradingView; el informe anterior menciona que otra fuente la estima el 23 de diciembre)."
+      "evento": "Micron publica resultados del 1T FY2027 después del cierre del mercado estadounidense, con llamada a las 16:30 ET y webcast en vivo (fecha confirmada por la empresa el 19 de noviembre)."
     }
   ],
   "noticias": [
     {
-      "titulo": "Micron Soars 6% as CEO Sees Memory Crunch Through 2028, Calls Memory a Strategic Asset",
-      "fuente": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-soars-6-ceo-sees-203122193.html",
-      "fecha": "2026-12-01",
-      "impacto": "positivo",
-      "nota": "El CEO anticipó oferta de memoria más ajustada en 2027 y 2028, lo que sostuvo el rebote de la acción."
-    },
-    {
-      "titulo": "MU Stock $731.58: Micron Deals Run Past 2031, Buyback 9 Dec",
-      "fuente": "FinanceFeeds",
-      "url": "https://financefeeds.com/micron-mu-stock-731-wednesday-deals-past-2031-buyback-9-december-bull-778-bear-690/",
-      "fecha": "2026-12-01",
-      "impacto": "positivo",
-      "nota": "Confirma el cierre de 731,58 USD el 1 de diciembre y vincula el avance con contratos que llegan hasta 2031."
-    },
-    {
-      "titulo": "Why Is Micron Technology Stock Falling Wednesday?",
+      "titulo": "Why Is Micron Technology Stock Gaining Thursday?",
       "fuente": "Benzinga",
-      "url": "https://www.benzinga.com/markets/tech/26/12/63781490/why-is-micron-technology-stock-falling-wednesday-2",
-      "fecha": "2026-12-02",
-      "impacto": "negativo",
-      "nota": "La caída en preapertura hasta 707,37 USD refleja que el rebote es frágil ante el escrutinio a NVIDIA y la debilidad sectorial."
-    },
-    {
-      "titulo": "Micron (NASDAQ: MU) stock rises as AI memory demand strengthens growth outlook",
-      "fuente": "BeInsure",
-      "url": "https://beinsure.com/news/micron-stock-rises-as-ai-memory-demand-strengthens-growth-outlook/",
-      "fecha": "2026-12-01",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/upgrades/26/12/63834586/why-is-micron-technology-stock-gaining-thursday",
+      "fecha": "2026-12-03",
       "impacto": "positivo",
-      "nota": "Recoge la subida de 2,06% en la sesión del martes y el consenso de analistas de 27 compras y 2 manten, dato útil para medir el sentimiento."
+      "nota": "Goldman Sachs mejoró la calificación a compra y la acción subió cerca de 4% en la sesión, aunque el precio objetivo se redujo a 1.100 USD."
     },
     {
-      "titulo": "Micron Shares Climb as Wall Street Rethinks the Memory Shortage Timeline",
-      "fuente": "Ad-hoc-news",
-      "url": "https://ad-hoc-news.de/boerse/news/unternehmensnachrichten/micron-shares-climb-as-wall-street-rethinks-the-memory-shortage-timeline/70569175",
-      "fecha": "2026-11-27",
+      "titulo": "Micron Stock (MU) Rises 5.8% After Goldman Sachs Note (Dec 3)",
+      "fuente": "Gotrade",
+      "url": "https://heygotrade.com/en/news/micron-mu-stock-news-december-4-2026",
+      "fecha": "2026-12-03",
+      "impacto": "positivo",
+      "nota": "Confirma el cierre de 761,10 USD el 3 de diciembre (+5,78%) y que el título cotiza unos 39% por debajo de su máximo de 52 semanas."
+    },
+    {
+      "titulo": "Why Is Micron Stock Falling Friday?",
+      "fuente": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63870785/why-is-micron-stock-falling-friday-2",
+      "fecha": "2026-12-04",
+      "impacto": "negativo",
+      "nota": "Explica la caída premarket de 4,81% a 724,50 USD por preocupaciones sobre OpenAI, el escrutinio a NVIDIA y la toma de beneficios, y da las medias móviles de 20, 50 y 200 días."
+    },
+    {
+      "titulo": "Is Micron (MU) Stock Still a Buy After Goldman's Upgrade and a Pullback?",
+      "fuente": "Blockonomi",
+      "url": "https://blockonomi.com/is-micron-mu-stock-still-a-buy-after-goldmans-upgrade-and-a-pullback/",
+      "fecha": "2026-12-04",
+      "impacto": "negativo",
+      "nota": "Reporta la caída de 4,4% a 727,32 USD en premarket y menciona que la solicitud de Kioxia para cotizar en EE. UU. llegó el mismo día, sin relación directa con Micron."
+    },
+    {
+      "titulo": "Goldman Sachs Just Called Micron Stock a Buy. Here's Why I'm Not Buying Yet.",
+      "fuente": "The Motley Fool",
+      "url": "https://fool.com/investing/2026/12/04/goldman-sachs-just-called-micron-stock-a-buy-here-s-why-i-m-not-buying-yet",
+      "fecha": "2026-12-04",
       "impacto": "neutral",
-      "nota": "Muestra la división entre UBS y BNP sobre cuánto durará la escasez de memoria, que es el eje del debate sobre el precio objetivo."
+      "nota": "Señala que la desaceleración de los aumentos de precio de DRAM y que los contratos de largo plazo cubren solo parte de las ventas futuras son los puntos de duda."
+    },
+    {
+      "titulo": "Micron Reports Q1 Earnings on December 17 — Who Owns the Stock as MU Slides in Premarket Today",
+      "fuente": "TipRanks",
+      "url": "https://www.tipranks.com/news/micron-reports-q1-earnings-on-december-17-who-owns-the-stock-as-mu-slides",
+      "fecha": "2026-12-02",
+      "impacto": "neutral",
+      "nota": "Confirma la fecha del 17 de diciembre y el consenso de BPA de 38,26 USD, con una calificación de consenso de compra fuerte."
     }
   ],
   "metricas": {}

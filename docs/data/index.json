@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-03T16:15:48+00:00",
+  "actualizado": "2026-12-04T21:48:59+00:00",
   "empresas": [
     {
       "ticker": "NVDA",
       "nombre": "NVIDIA Corporation",
       "sentimiento": "negativo",
-      "actualizado": "2026-12-03T16:14:34+00:00",
-      "resumen": "Las acciones de Nvidia cotizan a la baja el 3 de diciembre: cayeron 3,2% el 2 de diciembre según Trefis y rondaban los 146,75 dólares (-3,27%) al inicio de la comparecencia pública de Jensen Huang ante el Senado, según Finexus; ese precio es intradía y no procede de Finnhub. El Comité Bancario del Senado interroga hoy a Huang en sesión pública, después de una sesión a puerta cerrada en la Cámara de Representantes y de citaciones del Departamento de Justicia por posible desvío de chips a China. Los analistas consultados ven el tema regulatorio como el factor dominante, mientras la demanda de chips para IA sigue siendo un soporte de fondo sin cambios claros en las noticias de hoy.",
-      "precio": 146.75,
+      "actualizado": "2026-12-04T21:47:47+00:00",
+      "resumen": "Las acciones de Nvidia caen con fuerza el 4 de diciembre de 2026: Yahoo Finance reporta una caída de más de 7% en la apertura y Forbes de 8,3% a las 10:15 ET, tras la comparecencia de Jensen Huang ante el Senado y un informe de Semafor sobre un posible retraso en la presentación de su informe trimestral 10-Q. A ello se suma que, según la prensa, OpenAI no alcanzó sus objetivos de ingresos del cuarto trimestre, lo que arrastró al resto del sector de IA. La demanda de computación para IA sigue siendo fuerte según Motley Fool y AWS, mientras la competencia de chips propios de los hiperescalares se intensifica con la disponibilidad general de Vera Rubin en AWS y el nuevo chip Trainium3SR de Amazon. Finnhub no aportó precio ni métricas, y las cotizaciones intradía de las fuentes no coinciden (por ejemplo, 138,92 dólares en una instantánea de Robinhood), por lo que precio_aprox queda en null.",
+      "precio": null,
       "cambio_pct": null,
       "moneda": "USD",
       "historial": [
@@ -16,29 +16,31 @@
     },
     {
       "ticker": "ANT",
-      "nombre": "Anthropic, PBC (Nasdaq: ANT)",
-      "sentimiento": "positivo",
-      "actualizado": "2026-12-03T16:15:05+00:00",
-      "resumen": "La acción se recuperó con fuerza desde su mínimo intradía de 73,85 USD del 25 de noviembre. El cierre del 1 de diciembre fue de 110,76 USD y en la preapertura del 3 de diciembre subía alrededor de 4,2% hasta 116,37 USD, según Yahoo Finance, lo que la pondría en máximos desde su salida a bolsa. El dato de cierre del 30 de noviembre (106,45 USD, +15,86%) ya aparece confirmado por varias fuentes, por lo que se resuelve la duda del informe anterior. Los riesgos principales siguen siendo el desbloqueo de hasta 303 millones de acciones el 15 de diciembre y las pérdidas netas muy grandes frente a una valoración de alrededor de 1,23 billones USD. Finnhub no devolvió datos de mercado, así que las cifras son de fuentes web y algunas difieren entre medios.",
-      "precio": null,
-      "cambio_pct": null,
+      "nombre": "Anthropic, PBC (NASDAQ: ANT)",
+      "sentimiento": "neutral",
+      "actualizado": "2026-12-04T21:48:21+00:00",
+      "resumen": "Finnhub no devolvió datos de mercado, así que las cifras provienen de fuentes web. Según Motley Fool, la acción cerró el 3 de diciembre en 121,04 USD (+4,10% ese día), con una ganancia de 45,8% en cinco sesiones y una valoración de unos 1,62 billones USD. En la sesión nocturna cayó a 115,07 USD, más de 6% por debajo de su máximo histórico, según Yahoo Finance. La noticia más relevante es la confirmación de su entrada al Nasdaq-100 el 21 de diciembre, pero el consenso de analistas sigue cerca del precio actual y el primer desbloqueo de acciones llega el 15 de diciembre.",
+      "precio": 121.04,
+      "cambio_pct": 13.71,
       "moneda": "USD",
       "historial": [
-        106.45
+        106.45,
+        121.04
       ]
     },
     {
       "ticker": "MU",
-      "nombre": "Micron Technology, Inc.",
+      "nombre": "Micron Technology, Inc. (NASDAQ: MU)",
       "sentimiento": "neutral",
-      "actualizado": "2026-12-02T12:12:58+00:00",
-      "resumen": "La acción cerró el 1 de diciembre en 731,58 USD, con una subida de 5,96% impulsada por los comentarios del CEO en la conferencia de UBS, que anticipó oferta de memoria más ajustada en 2027 y 2028 y mencionó contratos con clientes que llegan hasta 2031. En la preapertura del 2 de diciembre el título cotizaba cerca de 707,37 USD (-3,31%), arrastrado por la presión sobre los semiconductores tras el escrutinio a NVIDIA. El precio sigue muy por debajo de su máximo de 52 semanas, y los resultados del 1T FY2027, previstos para el 17 de diciembre, son la siguiente prueba. El precio de 707,37 USD es una cifra de preapertura, no un cierre, y las fuentes no coinciden en el máximo de 52 semanas.",
-      "precio": 707.37,
-      "cambio_pct": 2.1,
+      "actualizado": "2026-12-04T21:48:59+00:00",
+      "resumen": "Micron cerró el 3 de diciembre en 761,10 USD (+5,78%), impulsada por la mejora a compra de Goldman Sachs y por un rally generalizado de chips, aunque la firma recortó su precio objetivo de 1.250 a 1.100 USD. En la preapertura del 4 de diciembre la acción cedía entre 4,4% y 4,8% (unos 724 a 727 USD), presionada por un informe de que OpenAI va por debajo de sus metas de ingresos, el escrutinio del Congreso a NVIDIA y toma de beneficios. Los resultados del 1T FY2027 se publicarán el 17 de diciembre después del cierre, con una guía de ingresos de 61.500 millones de USD. El título sigue entre 37% y 39% por debajo de su cierre récord de 1.213,56 USD del 25 de junio, según distintas fuentes.",
+      "precio": 727.32,
+      "cambio_pct": 2.82,
       "moneda": "USD",
       "historial": [
         692.83,
-        707.37
+        707.37,
+        727.32
       ]
     }
   ]
